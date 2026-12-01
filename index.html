@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>奇楠沉香种植手册 · 海口版</title>
+<title>奇楠沉香种植手册 · 海口版（大白话版）</title>
 <style>
 :root{
   --paper:#f7f6f1; --card:#ffffff; --ink:#22211e; --ink2:#52514e; --muted:#898781;
@@ -12,7 +12,7 @@
   --blue:#2a78d6; --orange:#eb6834; --chart-surface:#fcfcfb;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;font-size:15.5px}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink);line-height:1.9;font-size:17px}
 /* ---------- 顶栏 ---------- */
 .topbar{position:sticky;top:0;z-index:50;background:rgba(247,246,241,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:10px 22px}
 .topbar .t{font-weight:700;font-size:16px}
@@ -51,7 +51,7 @@ sup a{font-size:11px;text-decoration:none}
 .note.red{background:var(--red-bg);border-color:#f0c9c2;color:#7c2d22}
 .note.green{background:var(--green-bg);border-color:var(--green-line);color:var(--green)}
 .note .h{font-weight:700;display:block;margin-bottom:3px}
-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.8px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
 th{background:#f4f2ea;text-align:left;padding:9px 12px;border-bottom:2px solid var(--line);font-size:13px;color:var(--ink)}
 td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
 tr:hover td{background:#faf9f4}
@@ -128,14 +128,14 @@ figure.ph.missing .slot{display:flex}
   <a href="#sop" style="color:var(--red);font-weight:700">🔴 根腐病急救 SOP</a>
   <div class="grp">正文章节</div>
   <a href="#ch1">1 认识奇楠沉香</a>
-  <a href="#ch2">2 海口基地条件</a>
-  <a href="#ch3">3 园地建立与定植</a>
-  <a href="#ch4">4 幼树期管理</a>
-  <a href="#ch5">5 病虫害防治</a>
-  <a href="#ch6">6 台风与雨季管理</a>
-  <a href="#ch7">7 结香管理</a>
-  <a href="#ch8">8 农事日历（12月）</a>
-  <a href="#ch9">9 附录：用药速查与来源</a>
+  <a href="#ch2">2 海口的天气和土</a>
+  <a href="#ch3">3 选地、整地、种树</a>
+  <a href="#ch4">4 幼树怎么伺候</a>
+  <a href="#ch5">5 病虫害（烂根重点）</a>
+  <a href="#ch6">6 台风和雨季</a>
+  <a href="#ch7">7 打孔结香</a>
+  <a href="#ch8">8 每月该干什么</a>
+  <a href="#ch9">9 买药表·小词典·来源</a>
 </nav>
 
 <main>
@@ -143,23 +143,24 @@ figure.ph.missing .slot{display:flex}
 <!-- ============ 封面导读 ============ -->
 <section id="ch0">
   <h1>奇楠沉香种植手册 · 海口版</h1>
-  <p style="margin-top:2px">基于海南海口基地的气候、土壤与台风条件编制 · 覆盖建园 → 幼树 → 病虫害 → 结香全周期</p>
+  <p style="margin-top:2px">大白话版本，一家老小都能看懂 · 从选地种树、日常伺候、治病救树到打孔结香，一本看完</p>
   <div class="chips">
-    <span class="chip">热带季风气候 · 年均温 ~24.5℃</span>
-    <span class="chip">年降雨 1650–1800mm · 雨季5–10月</span>
-    <span class="chip">砖红壤 · 偏黏重 · 微酸性</span>
-    <span class="chip warn">台风走廊 · 年均约4次影响</span>
-    <span class="chip warn">根腐病高风险窗口：雨季+台风涝渍</span>
+    <span class="chip">全年都热，树全年都长</span>
+    <span class="chip">雨下得多：5~10月占八成</span>
+    <span class="chip">红土偏黏，先改排水</span>
+    <span class="chip warn">台风走廊：一年约来4次</span>
+    <span class="chip warn">最当心：雨季＋台风后的烂根病</span>
   </div>
   <div class="note red" id="sop-preview">
-    <span class="h">🔴 现在正发生根腐病？</span>
-    直接点右上角「根腐病急救」跳到第5章 SOP：先排水晾根 → 剪腐根减枝叶 → 敌克松/多菌灵/恶霉灵灌根（7–10天一次×2–3次）。动手前先按第5章「三步鉴别法」确认病型——镰刀菌根腐、积水沤根、白绢病三者的处置完全不同。
+    <span class="h">🔴 树在烂根？先点右上角红按钮</span>
+    进第5章照五步救：先停水放水晒根 → 剪掉一小半枝叶 → 药水灌根（恶霉灵/敌克松/多菌灵，7~10天一次，连灌2~3次）。动手前先按第5章「三步鉴别」弄清是哪种病——真烂根、泡根、白绢病，治法完全不一样。
   </div>
-  <h3>手册怎么用</h3>
+  <h3>这本手册怎么用</h3>
   <ul>
-    <li><b>急救导向</b>：病了先查第5章（症状对比图 → 三步鉴别 → 分树龄 SOP → 用药速查表）；</li>
-    <li><b>预防导向</b>：第2章把海口的每个气候风险映射到对策；第8章按月提醒农事；</li>
-    <li><b>参考图</b>：目录 <code>Desktop/qinan_photos/</code> 中 01–07 为公开授权参考图，随手册一起保管、一起移动。</li>
+    <li><b>树病了</b>：翻到第5章——先看图认病，再照三步鉴别，然后照五步救树，买药照第9章的表；</li>
+    <li><b>树没病</b>：第2章看天做事，第8章看月份做事，把病挡在来之前；</li>
+    <li><b>有看不懂的词</b>：翻到第9章末尾的「名词小词典」，都有大白话解释；</li>
+    <li><b>参考图</b>：Desktop 的 qinan_photos 文件夹里是 7 张公开授权的参考图，和手册放一起、移动一起动。</li>
   </ul>
   <p style="font-size:12.5px;color:var(--muted)">编制日期 2026-12-01 · 内容基于公开权威资料整理（见第9章来源），用药请以产品标签和当地植保部门意见为准。</p>
 </section>
@@ -167,14 +168,14 @@ figure.ph.missing .slot{display:flex}
 <!-- ============ 1 认识奇楠 ============ -->
 <section id="ch1">
   <h2><span class="no">第 1 章</span>认识奇楠沉香</h2>
-  <h3>奇楠是什么：沉香中的顶级品系</h3>
-  <p>奇楠（伽楠）是沉香中结香快、含油高、香韵顶级的特异种质的统称，生产上以<b>嫁接繁育</b>为主——取奇楠优树枝条作接穗，嫁接在普通白木香（土沉香，<i>Aquilaria sinensis</i>，海南本土树种）砧木上。这项2013年起源于广东电白的嫁接技术，把原本需数十年至上百年才能自然结香的沉香，缩短为<b>「3年结香、5年结油」</b><sup><a href="#ref">[1][2]</a></sup>。海南（如屯昌基地）的实践表明，奇楠在琼岛具有<b>结香早、结香快、品质好、产量高</b>的优势<sup><a href="#ref">[3]</a></sup>。</p>
+  <h3>奇楠是什么：沉香里的「尖子生」</h3>
+  <p>奇楠（伽楠）就是沉香里的尖子生：<b>结香早、出油多、香得好、卖价高</b>。现在种奇楠，都是剪奇楠好树的枝条，接到普通沉香苗上长成的——这叫<b>嫁接苗</b>（接的那道口叫「接口」，以后要护住它）。这门手艺2013年从广东电白传开，把原本要等几十年上百年的香，变成了<b>「3年结香、5年结油」</b><sup><a href="#ref">[1][2]</a></sup>。海南（屯昌就有示范基地）种出来的奇楠，结香早、品质好、产量高<sup><a href="#ref">[3]</a></sup>。</p>
   <table>
-    <tr><th>对比项</th><th>奇楠（嫁接苗）</th><th>普通白木香</th></tr>
-    <tr><td><b>首次结香</b></td><td>种后 3–5 年，普通电钻打孔即可结香<sup><a href="#ref">[1]</a></sup></td><td>一般 7–12 年，需 10 年以上或径 20cm 以上造香<sup><a href="#ref">[2][4]</a></sup></td></tr>
-    <tr><td><b>成香周期</b></td><td>打孔后 2–3 年形成较高质量沉香<sup><a href="#ref">[1]</a></sup></td><td>结香慢，自然结香需数十年</td></tr>
-    <tr><td><b>价值</b></td><td>顶级奇楠香料价格远高于普通沉香</td><td>常规药用/香用沉香</td></tr>
-    <tr><td><b>管理要求</b></td><td><b>更精细</b>：嫁接口保护、忌肥害烧根、忌积水</td><td>粗生耐管，乡土树种适应性强</td></tr>
+    <tr><th>比什么</th><th>奇楠（嫁接苗）</th><th>普通沉香树</th></tr>
+    <tr><td><b>多快结香</b></td><td>种3~5年，电钻打个孔就能结香<sup><a href="#ref">[1]</a></sup></td><td>一般要7~12年，树要10年以上、碗口那么粗才能造香<sup><a href="#ref">[2][4]</a></sup></td></tr>
+    <tr><td><b>香多久能收</b></td><td>打孔后2~3年就是好香<sup><a href="#ref">[1]</a></sup></td><td>结香慢，等香要几十年</td></tr>
+    <tr><td><b>值不值钱</b></td><td>顶级奇楠，价钱远高于普通沉香</td><td>一般药用、香用</td></tr>
+    <tr><td><b>好不好伺候</b></td><td><b>要伺候细</b>：护住接口、肥别烧根、地别积水</td><td>皮实好管，本地乡土树</td></tr>
   </table>
 
   <h3>生长周期时间轴</h3>
@@ -206,18 +207,18 @@ figure.ph.missing .slot{display:flex}
   </div>
   <p style="font-size:12.5px;color:var(--muted)">参考图摄于香港公园、嘉道理农场等地，来自 Wikimedia Commons（CC 授权），展示白木香典型形态；奇楠与白木香同种，营养体形态相近。幼树识别以嫁接口和品种标签为准，购苗务必索取品种与砧木信息。</p>
 
-  <div class="note"><span class="h">📌 购苗提醒</span>奇楠苗市场品系混杂，务必从正规种苗基地购嫁接苗，认准<b>嫁接口愈合良好、根系发达、无病斑</b>的壮苗（苗高30cm以上可定植<sup><a href="#ref">[5]</a></sup>）。带病苗是根腐病的最早入口之一。</div>
+  <div class="note"><span class="h">📌 买苗三看</span>一看<b>接口</b>愈合好不好；二看<b>根</b>多不多壮不壮；三看<b>叶子</b>有没有病斑。苗高过膝盖（30公分）就能下地<sup><a href="#ref">[5]</a></sup>。去正规基地买、问清品种、留好标签——带病的苗，是烂根病最早进门的一条路。</div>
 </section>
 
 <!-- ============ 2 海口条件 ============ -->
 <section id="ch2">
   <h2><span class="no">第 2 章</span>海口基地条件分析</h2>
-  <h3>气候与土壤底盘</h3>
+  <h3>海口的天气和土，一句话说清</h3>
   <ul>
-    <li><b>气温</b>：热带季风气候，年均温约 24.5℃，全年适宜生长（沉香适生年均温19–25℃<sup><a href="#ref">[5]</a></sup>）；最冷1月均温约18℃，偶发寒潮需护幼苗。</li>
-    <li><b>降雨</b>：年降雨约 1650–1800mm，<b>雨季5–10月占全年约八成</b>，9月为降雨峰值月<sup><a href="#ref">[6]</a></sup>。</li>
-    <li><b>台风</b>：5–10月为台风季，<b>8–9月最集中</b>，海南岛素有「台风走廊」之称，年均有约4次台风影响<sup><a href="#ref">[6]</a></sup>。</li>
-    <li><b>土壤</b>：北部地带性土壤为<b>砖红壤</b>，南部中部偏黏重，偏酸性（pH 约4.5–6）<sup><a href="#ref">[7]</a></sup>；沉香喜土层深厚、疏松的砖红壤（pH 5.5–6.5 最佳<sup><a href="#ref">[8]</a></sup>），黏重地块必须先改良排水。</li>
+    <li><b>天热</b>：海口一年到头都热（全年平均24.5℃），树全年都能长，沉香就喜欢这天气（适宜19~25℃<sup><a href="#ref">[5]</a></sup>）。就1月偶来寒流，小苗要护一护。</li>
+    <li><b>雨多</b>：一年下1600~1800毫米的雨，<b>八成下在5~10月，9月最多</b><sup><a href="#ref">[6]</a></sup>。</li>
+    <li><b>台风多</b>：5~10月都可能来，<b>8、9月最凶</b>。海南本就叫「台风走廊」，一年约有4次台风影响<sup><a href="#ref">[6]</a></sup>。</li>
+    <li><b>土黏</b>：海口北边多是红土（学名叫砖红壤），偏黏、偏酸<sup><a href="#ref">[7]</a></sup>。沉香喜欢松软深厚的红土，酸碱5.5~6.5最合适<sup><a href="#ref">[8]</a></sup>——地黏，就先掺沙改好排水再种。</li>
   </ul>
 
   <div class="chartbox">
@@ -268,31 +269,31 @@ figure.ph.missing .slot{display:flex}
       <text x="92.1" y="400">1月</text><text x="156.3" y="400">2月</text><text x="220.5" y="400">3月</text><text x="284.7" y="400">4月</text><text x="348.8" y="400">5月</text><text x="413" y="400">6月</text><text x="477.2" y="400">7月</text><text x="541.3" y="400">8月</text><text x="605.5" y="400">9月</text><text x="669.7" y="400">10月</text><text x="733.8" y="400">11月</text><text x="798" y="400">12月</text>
     </g>
   </svg>
-  <div class="fig"><div class="cap">图 2-1 · 海口月度降雨（柱）与气温（线）多年均值（约值，各来源1380–1820mm不等<sup><a href="#ref">[6]</a></sup>）。雨季5–10月约占全年81%降雨。悬停查看数值。</div></div>
+  <div class="fig"><div class="cap">图 2-1 · 海口每个月下多少雨（柱子）、天有多热（线），是多年的平均数<sup><a href="#ref">[6]</a></sup>。5~10月的雨占全年81%。手指或鼠标放到柱子上，能看具体数字。</div></div>
   </div>
 
-  <h3>风险 → 对策映射（本手册的主线）</h3>
+  <h3>海口的难处 → 咋应对（这本手册的主线）</h3>
   <table>
-    <tr><th>海口条件</th><th>对奇楠的影响</th><th>手册对策（章节）</th></tr>
-    <tr><td><b>雨季降雨占八成</b></td><td>积水 → 根系缺氧 → <b>根腐病第一诱因</b></td><td>起垄+三级排水沟（第3章）；雨季巡查（第5/6章）；预防性灌根（第5章）</td></tr>
-    <tr><td><b>台风 8–9 月集中</b></td><td>倒伏、断枝、伤口入菌、风后涝渍爆发根腐</td><td>防风加固+灾后48小时SOP（第6章）</td></tr>
-    <tr><td><b>砖红壤偏黏重</b></td><td>排水慢、易板结、透气差</td><td>掺砂+有机质改良、深翻晒土、高垄（第3章）</td></tr>
-    <tr><td><b>夏季高温暴晒</b></td><td>1–3个月幼苗日灼、缓苗期死亡率高</td><td>遮阳网、早晚浇水（第3/4章）</td></tr>
-    <tr><td><b>冬季偶寒潮</b></td><td>幼苗冷风袭击死苗</td><td>覆盖、风障、保鲜膜罩苗（第4/8章）</td></tr>
-    <tr><td><b>高温高湿并存</b></td><td>炭疽病、卷叶虫等病虫害活跃</td><td>第5章综合防治</td></tr>
+    <tr><th>海口的难处</th><th>树会怎么样</th><th>怎么办（看哪章）</th></tr>
+    <tr><td><b>雨季雨水太集中</b></td><td>地里积水，根泡坏——<b>烂根病头号原因</b></td><td>起垄+三条沟排水（第3章）；雨季勤巡（第5、6章）；雨季前灌一次防病药（第5章）</td></tr>
+    <tr><td><b>台风多（8、9月最凶）</b></td><td>树吹倒、枝吹断、伤口进病菌，风后积水烂根爆发</td><td>打桩绑树+风后48小时抢救（第6章）</td></tr>
+    <tr><td><b>红土黏</b></td><td>水走得慢、地板结、根喘不上气</td><td>掺沙+沤熟的农家肥改土，深翻晒土，种高垄（第3章）</td></tr>
+    <tr><td><b>夏天太阳毒</b></td><td>一三个月的小苗晒死</td><td>拉遮阳网，早晚浇水（第3、4章）</td></tr>
+    <tr><td><b>冬天偶有寒流</b></td><td>小苗冻死</td><td>盖膜、挡风（第4、8章）</td></tr>
+    <tr><td><b>又热又潮</b></td><td>炭疽病、卷叶虫闹得凶</td><td>第5章</td></tr>
   </table>
 </section>
 
 <!-- ============ 3 园地建立 ============ -->
 <section id="ch3">
   <h2><span class="no">第 3 章</span>园地建立与定植</h2>
-  <h3>选址五条硬标准</h3>
+  <h3>选地五条硬标准</h3>
   <ol>
-    <li><b>地势较高、排水通畅</b>——忌低洼积水地（根腐病源头）；缓坡地最优，平地必须起垄；</li>
-    <li><b>背风或有天然屏障</b>——避开台风频发路径的迎风面，选背风坡向<sup><a href="#ref">[8]</a></sup>，无屏障则营造防护林带；</li>
-    <li><b>土层深厚疏松</b>——砖红壤/山地黄壤，pH 5.5–6.5，黏重地块掺砂+有机质改良后用<sup><a href="#ref">[5][8]</a></sup>；</li>
-    <li><b>有可靠水源</b>——旱季（11–4月）能灌溉，定植期连浇7天水；</li>
-    <li><b>交通与巡查方便</b>——病虫害早发现靠勤看。</li>
+    <li><b>地要高、水能走</b>——低洼积水地千万别要（那是烂根病的老窝）；缓坡地最好，平地必须起垄；</li>
+    <li><b>要能挡风</b>——避开台风迎面的坡，选背风的坡向<sup><a href="#ref">[8]</a></sup>；没遮挡就先种一圈防风林；</li>
+    <li><b>土要松、要厚</b>——红土最好，酸碱5.5~6.5；黏地掺沙、加沤熟的农家肥改好了再种<sup><a href="#ref">[5][8]</a></sup>；</li>
+    <li><b>旱时有水浇</b>——11月到4月是旱季，浇得上水；种树头七天要天天浇；</li>
+    <li><b>路好走</b>——常来看，病才能早发现。</li>
   </ol>
 
   <h3>起垄与三级排水系统（黏重土保命工程）</h3>
@@ -336,7 +337,7 @@ figure.ph.missing .slot{display:flex}
       <text x="470" y="300" fill="#22211e" font-weight="700">垄面宽≥1m，一垄一行</text>
     </g>
   </svg>
-  <div class="cap">图 3-1 · 高垄 + 三级排水剖面示意（纵向夸张画法）。海口黏重土基地的根腐病防控，七成功劳在排水工程。</div>
+  <div class="cap">图 3-1 · 高垄＋三条沟排水（切开看的侧面图）。海口黏土地防烂根，七成功夫在这套沟上。</div>
   </div>
 
   <h3>种植密度</h3>
@@ -363,53 +364,53 @@ figure.ph.missing .slot{display:flex}
     </g>
     <rect x="758" y="40" width="72" height="210" fill="none" stroke="#898781" stroke-dasharray="6 5" rx="6"/>
     <text x="794" y="135" font-size="12.5" fill="#898781" text-anchor="middle" transform="rotate(90 794 135)">作业道</text>
-    <text x="50" y="285" font-size="13" fill="#52514e">推荐 3×3m ≈ <tspan font-weight="700" fill="#22211e">74 株/亩</tspan>；早期求产量可 2×3m ≈ 111 株/亩（后期间伐）；造香循环作业选 3×4m ≈ 55 株/亩</text>
+    <text x="50" y="285" font-size="13" fill="#52514e">推荐 3×3米 ≈ <tspan font-weight="700" fill="#22211e">74 棵/亩</tspan>；早期想多收可 2×3米 ≈ 111 棵/亩（以后再疏）；要打孔采香方便就 3×4米 ≈ 55 棵/亩</text>
   </svg>
   <div class="cap">图 3-2 · 种植密度布局（俯视）。奇楠需打孔、采香等精细作业，行间留作业道。</div>
   </div>
 
-  <h3>定植 SOP（3–5月春植最佳<sup><a href="#ref">[8]</a></sup>）</h3>
+  <h3>怎么种（3~5月春植最好<sup><a href="#ref">[8]</a></sup>）</h3>
   <div class="sop">
-    <div class="st"><div><div class="tt">挖穴回土：50–60cm 见方</div><div class="bd">黏重土掺砂与腐熟有机质改良回土。<b>奇楠苗慎用底肥</b>：未腐熟肥/化肥贴根 = 烧根 = 根腐病入口。要用基肥也必须用<b>充分腐熟</b>有机肥 1–2kg/穴 + 钙镁磷肥或复合肥约 250g/穴，且与土拌匀、与根隔离<sup><a href="#ref">[9][10]</a></sup>；经验做法是「先净土定植、成活 20 天后再薄施」<sup><a href="#ref">[10]</a></sup>。</div></div></div>
-    <div class="st"><div><div class="tt">栽植深度：覆土与根颈平齐</div><div class="bd">不深栽（深栽焖根易烂），<b>嫁接口必须露出地面</b>；稀泥加细土栽植、踩实，勿伤根、成活前不摇动苗木<sup><a href="#ref">[10]</a></sup>。</div></div></div>
-    <div class="st"><div><div class="tt">定根水：浇多浇透，雨天也要浇</div><div class="bd">使土壤与根系融合；此后连续一周早晚浇水（避开中午），有雨水可减少频次<sup><a href="#ref">[10]</a></sup>。约 30 天缓苗期内精心呵护<sup><a href="#ref">[8]</a></sup>。</div></div></div>
-    <div class="st"><div><div class="tt">遮阴防晒</div><div class="bd">夏季定植先拉遮阳网，1 个月后再逐步撤除；1–3 个月苗尤其娇弱，可利用槟榔、果树等套种遮阴（沉香与槟榔、橄榄等混种无排挤<sup><a href="#ref">[5]</a></sup>）。</div></div></div>
-    <div class="st"><div><div class="tt">禁肥期</div><div class="bd">种下 <b>20 天内严禁任何施肥</b>；首次施肥也只可薄施复合肥，施在离树头 10cm 以外或滴水线下，防烧根<sup><a href="#ref">[10]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">挖穴：锅口大（50~60公分见方）</div><div class="bd">黏土掺沙、掺沤熟的农家肥再回土。<b>千万别往穴里放假肥！</b>没沤熟的鸡粪、化肥贴着根，就是烧根，烧出的伤口正是烂根病菌进来的门。要用底肥，必须是<b>沤透的</b>农家肥2~4斤+钙镁磷肥半斤左右，拌进土里、别挨着根<sup><a href="#ref">[9][10]</a></sup>。老手的做法更稳：<b>先用干净土种活，过20天再薄薄补肥</b><sup><a href="#ref">[10]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">深浅：埋到苗原来的土印子</div><div class="bd">别深埋（深了焖根容易烂），<b>接口必须露在土面外面</b>；用稀泥加细土栽、踩实。别碰伤根，没活之前别摇树<sup><a href="#ref">[10]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">定根水：头一水要浇透，下雨天也要浇</div><div class="bd">让土和根贴在一起。之后连浇7天，早晚各一次，躲开中午；下雨就少浇<sup><a href="#ref">[10]</a></sup>。头一个月是缓苗期（扎根缓劲），要当祖宗一样伺候<sup><a href="#ref">[8]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">遮阴：夏天种先拉遮阳网</div><div class="bd">过一个月再慢慢撤。一三个月的小苗最娇气，也可以种在槟榔、果树底下借荫（沉香和槟榔、橄榄这些混种不相克<sup><a href="#ref">[5]</a></sup>）。</div></div></div>
+    <div class="st"><div><div class="tt">头20天严禁施肥</div><div class="bd">第一回施肥也要少，撒在<b>离树头10公分以外</b>、或树枝滴水的那一圈，别贴着树蔸，防烧根<sup><a href="#ref">[10]</a></sup>。</div></div></div>
   </div>
 </section>
 
 <!-- ============ 4 幼树管理 ============ -->
 <section id="ch4">
   <h2><span class="no">第 4 章</span>幼树期管理（1–3 年）</h2>
-  <h3>水：旱灌涝排</h3>
+  <h3>水：旱了浇，淹了排</h3>
   <ul>
-    <li><b>旱季（11–4月）</b>：及时灌溉，幼树缺水直接停长；</li>
-    <li><b>雨季（5–10月）</b>：反向操作——<b>排涝优先</b>，每周巡沟一次，雨后 2 小时内垄面无积水；</li>
-    <li>浇水早晚进行，避开中午高温。</li>
+    <li><b>旱季（11~4月）</b>：及时浇，小树缺水就停长；</li>
+    <li><b>雨季（5~10月）</b>：反过来，<b>排水第一</b>——每周巡一遍沟，雨停2小时后地里不能有积水；</li>
+    <li>浇水早晚浇，躲开中午大太阳。</li>
   </ul>
-  <h3>肥：薄肥勤施，忌生肥贴根</h3>
+  <h3>肥：少吃多餐，生肥贴根是大忌</h3>
   <table>
-    <tr><th>时期</th><th>方案</th><th>要点</th></tr>
-    <tr><td>种后 0–20 天</td><td><b>禁肥</b></td><td>缓苗期，施肥=烧根风险</td></tr>
-    <tr><td>首年</td><td>成活 20 天后薄施复合肥，之后每季一次</td><td>离树头 10cm 外或滴水线下；优选沉香专用有机菌肥（护根防病<sup><a href="#ref">[10]</a></sup>）</td></tr>
-    <tr><td>2–3 年</td><td>每年春梢萌动前施一次腐熟有机肥水；秋季追营养肥每株 0.2–0.3kg<sup><a href="#ref">[11]</a></sup></td><td>逐年增量；从未腐熟鸡粪/生粪是根腐大忌</td></tr>
-    <tr><td>造香前 1 年</td><td><b>停肥</b>（控长势促结香）</td><td>地方标准要求<sup><a href="#ref">[9]</a></sup></td></tr>
+    <tr><th>什么时候</th><th>怎么喂</th><th>注意</th></tr>
+    <tr><td>种下 0~20 天</td><td><b>不喂！</b></td><td>缓苗期，喂肥=烧根</td></tr>
+    <tr><td>第一年</td><td>活过20天后少少喂点复合肥，以后每季度一次</td><td>撒在离树头10公分外、或树枝滴水那圈；最好用沉香专用有机菌肥（护根又防病<sup><a href="#ref">[10]</a></sup>）</td></tr>
+    <tr><td>2~3 年</td><td>每年春天发新梢前浇一次沤熟的粪水；秋天每棵追四五两到半斤营养肥<sup><a href="#ref">[11]</a></sup></td><td>一年比一年多喂点；生鸡粪、没沤熟的粪千万别用</td></tr>
+    <tr><td>准备造香前一年</td><td><b>停喂</b>（让树缓下来，才肯结香）</td><td>标准里写的<sup><a href="#ref">[9]</a></sup></td></tr>
   </table>
-  <h3>除草松土与修剪</h3>
+  <h3>锄草松土和修剪</h3>
   <ul>
-    <li>每年松土除草 2 次：<b>伏旱前、秋末冬初</b>，健康杂草可翻埋入土作肥<sup><a href="#ref">[10]</a></sup>；<b>病株残枝残根严禁翻埋</b>，必须移出园外烧毁<sup><a href="#ref">[19]</a></sup>；近树蔸处浅松，勿伤根；</li>
-    <li>修剪下部枝、病弱枝、过密枝，促主干生长；5 年左右胸径 10–15cm 时适当截顶控高<sup><a href="#ref">[8]</a></sup>；</li>
-    <li>前 3 年可套种短周期药材/作物，立体增收兼遮阴保湿<sup><a href="#ref">[10]</a></sup>。</li>
+    <li>每年锄两次草松两次土：<b>入伏前一次、秋末冬初一次</b>。好草可以翻埋当肥；<b>病枝病根千万别翻埋</b>，捡出园子烧掉<sup><a href="#ref">[10][19]</a></sup>！树蔸边浅浅锄，别伤根；</li>
+    <li>修掉下面的枝、病枝、太密的枝，让树往高长；长到5年、树干有碗口粗，就掐顶别让它疯长<sup><a href="#ref">[8]</a></sup>；</li>
+    <li>头三年行间可以套种短周期的药材庄稼，又遮阴保湿又多一份收入<sup><a href="#ref">[10]</a></sup>。</li>
   </ul>
-  <div class="note"><span class="h">🧊 冬季防寒（海口也要做）</span>寒流来袭前，幼苗夜间用保鲜膜/遮阳网罩住、设风障防冷风直吹，白天揭开通风；1–3 个月小苗是冻害最敏感群体<sup><a href="#ref">[10]</a></sup>。</div>
+  <div class="note"><span class="h">🧊 冬天防寒（海口也要做）</span>寒流来之前，小苗夜里用保鲜膜或遮阳网罩住、挡住冷风，白天揭开透气。一三个月的小苗最怕冻<sup><a href="#ref">[10]</a></sup>。</div>
 </section>
 
 <!-- ============ 5 病虫害（核心章） ============ -->
 <section id="ch5">
   <h2><span class="no">第 5 章</span>病虫害防治（核心章）</h2>
 
-  <h3>根腐病专题 —— 症状识别</h3>
-  <p>根腐病是土传真菌病害（以<b>镰刀菌</b>为主，疫霉类也可引起类似症状），病菌在土壤中长期存活，经土壤、水流传播，从根部伤口侵入；<b>排水不良、积水、种植过密、未腐熟肥料烧根</b>是最常见诱因</p><sup><a href="#ref">[5][12]</a></sup>。海口的雨季+黏重土+台风涝渍，正是它的「组合拳」窗口。
+  <h3>烂根病（根腐病）——先认病</h3>
+  <p>烂根病是<b>土里带的病菌</b>（主要是镰刀菌）闹的。病菌平时就住在土里、藏在烂在地里的病枝病根和没沤熟的肥里，顺着水和土传，从根上的伤口钻进去。<b>排水差、地积水、种太密、生肥烧了根，它就来</b><sup><a href="#ref">[5][12]</a></sup>。海口的雨季＋黏土＋台风泡水，正是它闹事的日子。</p>
   <div class="fig">
   <svg viewBox="0 0 880 300" role="img" aria-label="根腐病四级症状对比图">
     <g font-size="12" fill="#52514e">
@@ -419,8 +420,8 @@ figure.ph.missing .slot{display:flex}
         <g fill="#3f7d4e"><ellipse cx="100" cy="68" rx="52" ry="28"/><ellipse cx="66" cy="80" rx="30" ry="18"/><ellipse cx="134" cy="80" rx="30" ry="18"/></g>
         <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
         <g stroke="#efe6d5" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,205"/><path d="M100,170 L60,205"/><path d="M100,170 L140,205"/><path d="M100,195 L72,232"/><path d="M100,195 L128,232"/></g>
-        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#2d6a4f" font-size="13">✓ 健康</text>
-        <text x="100" y="290" text-anchor="middle">根白色/浅黄 · 叶浓绿</text>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#2d6a4f" font-size="13">✓ 好好的</text>
+        <text x="100" y="290" text-anchor="middle">根白净 · 叶绿油油</text>
       </g>
       <!-- 初期 -->
       <g transform="translate(224,0)">
@@ -431,8 +432,8 @@ figure.ph.missing .slot{display:flex}
         <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
         <g stroke="#e0c9a8" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,205"/><path d="M100,170 L60,205"/><path d="M100,170 L140,205"/><path d="M100,195 L72,232"/><path d="M100,195 L128,232"/></g>
         <g stroke="#a97b48" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,190 L65,222" opacity=".8"/><path d="M100,190 L135,222" opacity=".8"/></g>
-        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#b07d10" font-size="13">Ⅰ 初期</text>
-        <text x="100" y="290" text-anchor="middle">下部叶黄化 · 中午萎蔫早晚恢复</text>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#b07d10" font-size="13">① 刚开始</text>
+        <text x="100" y="290" text-anchor="middle">下面叶先黄 · 中午蔫晚又立起</text>
       </g>
       <!-- 中期 -->
       <g transform="translate(440,0)">
@@ -443,8 +444,8 @@ figure.ph.missing .slot{display:flex}
         <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
         <g stroke="#b08550" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,200"/><path d="M100,168 L62,200"/><path d="M100,168 L138,200"/></g>
         <g stroke="#5d3f22" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,200 L70,232"/><path d="M100,200 L130,232"/></g>
-        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#d35400" font-size="13">Ⅱ 中期</text>
-        <text x="100" y="290" text-anchor="middle">持续萎蔫 · 根颈褐变 · 细根腐</text>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#d35400" font-size="13">② 加重了</text>
+        <text x="100" y="290" text-anchor="middle">一直蔫 · 树蔸发褐 · 毛根烂</text>
       </g>
       <!-- 晚期 -->
       <g transform="translate(656,0)">
@@ -454,33 +455,34 @@ figure.ph.missing .slot{display:flex}
         <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
         <g stroke="#3d2a18" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,185"/><path d="M100,168 L66,195"/><path d="M100,168 L134,195"/></g>
         <g stroke="#241708" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="2 7"><path d="M100,195 L74,228"/><path d="M100,195 L126,228"/></g>
-        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#c0392b" font-size="13">Ⅲ 晚期</text>
-        <text x="100" y="290" text-anchor="middle">整株枯死 · 根颈木质部黑褐</text>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#c0392b" font-size="13">③ 晚了</text>
+        <text x="100" y="290" text-anchor="middle">整棵枯死 · 树蔸心子发黑</text>
       </g>
     </g>
   </svg>
-  <div class="cap">图 5-1 · 根腐病四级症状示意（上：树冠；下：根系剖面）。病害自下而上发展：先看叶黄萎，再扒土看根色。</div>
+  <div class="cap">图 5-1 · 烂根病四个阶段（上面看树冠，下面切开看根）。病从下往上走：先看叶子黄不黄，再挖土看根什么颜色。</div>
   </div>
 
-  <h3>根腐类病害三步鉴别法（一看叶 · 二扒土 · 三切茎）</h3>
+  <h3>先分清是哪种病：一看叶、二挖土、三切根</h3>
+  <div class="note green"><span class="h">📢 记住四句话</span><b>褐了烂了是病根，黑了臭了是泡根，白丝菜籽是绢病，光叶长斑是炭疽。</b>四种病治法完全不同，千万别用错。</div>
   <table>
-    <tr><th>一看叶 / 二扒土 / 三切茎所见</th><th>判断</th><th>首要动作</th></tr>
-    <tr><td>下部叶先黄、整株萎蔫；根皮褐色腐烂、细根腐朽、皮层易剥离，<b>切开木质部变褐</b></td><td><b>镰刀菌根腐</b></td><td>立即执行下方急救 SOP</td></tr>
-    <tr><td>根发黑、土壤渍水、有沤臭味；但<b>木质部颜色正常</b></td><td>积水沤根（生理性）</td><td>排水晾根为主，勿急下药；晾 3 天仍褐腐再按根腐灌根</td></tr>
-    <tr><td>茎基见<b>白色绢丝或菜籽状小菌核</b></td><td>白绢病</td><td>重病株拔除烧毁；清病残体杂草；土壤五氯硝基苯/石灰处理</td></tr>
-    <tr><td>根系正常，仅叶面褐色斑点/轮纹状病斑</td><td>炭疽病</td><td>见下「其他病害」表</td></tr>
+    <tr><th>看到什么</th><th>是什么病</th><th>先干什么</th></tr>
+    <tr><td>下面的叶先黄、整棵蔫；扒开土，根皮发褐腐烂、毛根烂了、皮一撕就掉，<b>切开树蔸，心子发褐</b></td><td><b>真烂根（镰刀菌）</b></td><td>马上按下面五步救</td></tr>
+    <tr><td>根发黑、地是泡的、有沤臭味；但<b>切开树蔸，心子颜色正常</b></td><td>泡根（水憋的，不是病菌）</td><td>先排水、扒土晒根，别急着下药；晒3天还烂，再按烂根治</td></tr>
+    <tr><td>树蔸上长白丝，或有像<b>油菜籽的小颗粒</b></td><td>白绢病</td><td>重的拔掉烧了；清干净杂草烂叶；土里撒石灰或五氯硝基苯</td></tr>
+    <tr><td>根好好的，就是叶子上长褐斑、一圈一圈的斑</td><td>炭疽病</td><td>见下面「其他病害」表</td></tr>
   </table>
 
-  <h3 id="sop">🔴 根腐病急救 SOP（分层执行）</h3>
-  <p>下面五步对<b>苗床幼苗、幼树、成树</b>通用，药液量与剪枝强度按树龄分档。发病中后期务必先扒土晾根、剪除腐烂根再灌药，否则药液到不了病部<sup><a href="#ref">[12]</a></sup>。</p>
+  <h3 id="sop">🔴 烂根病急救五步（小苗小树大树都照这个来）</h3>
+  <p>五步通用，只是药水量和剪枝轻重按树的大小分档。病到中后期，一定先扒土晒根、剪掉烂根再灌药——不做这两下，药水到不了病根上<sup><a href="#ref">[12]</a></sup>。</p>
   <div class="sop">
-    <div class="st hot"><div><div class="tt">Step 1 · 隔离排水（当天）</div><div class="bd">立即停止浇水；清通病株周边沟渠，排干积水；扒开根颈土层<b>晾根 2–3 天</b>（晴天进行，烈日用遮阳网挡晒）。病区插牌隔离，雨天不进园踩踏，工具专人专用。</div></div></div>
-    <div class="st hot"><div><div class="tt">Step 2 · 修剪减耗（当天）</div><div class="bd">疏除 <b>1/3–1/2 枝叶</b>减少蒸腾失水（成树重剪、幼苗轻剪），剪口平滑；已枯死大枝从基部锯除。病残枝叶全部移出园外烧毁，不作堆肥。</div></div></div>
-    <div class="st"><div><div class="tt">Step 3 · 剪腐根 + 药剂灌根（晾根后）</div><div class="bd">
-      剪除发黑腐烂的病根。灌根方案（任选其一，<b>轮换使用</b>防抗性）：首选 <b>30% 恶霉灵 800–1000 倍</b>（内吸性强、土传病害主流药剂<sup><a href="#ref">[12][13]</a></sup>）；或 <b>70% 敌克松 1000–1500 倍</b> / <b>50% 多菌灵 WP 500–800 倍</b><sup><a href="#ref">[5]</a></sup>；重症或贵重树加强：<b>6.25% 精甲·咯菌腈 1500 倍</b>；恶臭湿腐疑似疫霉类时改用<b>甲霜·恶霉灵 / 精甲·嘧菌酯</b>类<sup><a href="#ref">[12]</a></sup>。<br>
-      <b>每株灌药液量</b>：苗床幼苗 0.5–1kg ｜ 幼树 5–10kg ｜ 成树 15–20kg，沿树冠滴水线环形沟内缓缓浇入（见图 5-2）。<b>7–10 天一次，连灌 2–3 次</b>；灌后几天内避免大量浇水稀释药液<sup><a href="#ref">[12]</a></sup>。</div></div></div>
-    <div class="st"><div><div class="tt">Step 4 · 病死株处理与病土消毒</div><div class="bd">无法救治的枯死株：<b>整株挖除、运出园外烧毁</b>（勿留残根）；病穴撒<b>生石灰 0.5–1kg</b> 翻晒，闲置半年后补植<sup><a href="#ref">[5]</a></sup>。修剪/挖除工具用 75% 酒精或火焰消毒，防止带菌传病。</div></div></div>
-    <div class="st"><div><div class="tt">Step 5 · 复壮与菌群重建</div><div class="bd">新梢萌发、叶色转绿后，薄施 + 生根类（海藻酸/腐殖酸）根外追肥；之后施入<b>枯草芽孢杆菌 / 木霉菌等生物菌肥</b>改良土壤菌群<sup><a href="#ref">[5][12]</a></sup>——<b>生物菌剂与杀菌剂错开 7 天以上</b>，否则菌被药杀死（具体用法见下方「生物组合疗法」）。</div></div></div>
+    <div class="st hot"><div><div class="tt">第1步 · 先断水放水（当天就做）</div><div class="bd">马上别浇水了；把病树边上的沟清通，积水放干；把树蔸子的土扒开，<b>晒根两三天</b>（大太阳头拉张遮阳网，别把根晒坏）。病树插个牌做记号；下雨天别进园里踩；剪子锄头病树专用。</div></div></div>
+    <div class="st hot"><div><div class="tt">第2步 · 剪枝减负担（当天就做）</div><div class="bd">把枝叶<b>剪掉一小半</b>（大树多剪、小苗轻剪）——叶子少了水跑得慢，根才缓得过气。剪口要平；枯死的大枝从根上锯掉。剪下的病枝病叶全部挑出园子烧掉，别拿去堆肥。</div></div></div>
+    <div class="st"><div><div class="tt">第3步 · 剪烂根 + 灌药水（晒根以后）</div><div class="bd">
+      发黑发烂的根剪掉。药水任选一样，<b>换着用，别一种用到到底</b>：头选 <b>30% 恶霉灵，1斤药兑800~1000斤水</b>（土里传的病，最常用它<sup><a href="#ref">[12][13]</a></sup>）；或 <b>70% 敌克松，兑1000~1500斤水</b>；或 <b>50% 多菌灵，兑500~800斤水</b><sup><a href="#ref">[5]</a></sup>。病重、树金贵，加一道：<b>6.25% 精甲·咯菌腈，兑1500斤水</b>；土又湿又臭、像泡坏的，改用<b>甲霜·恶霉灵 或 精甲·嘧菌酯</b><sup><a href="#ref">[12]</a></sup>。<br>
+      <b>每棵浇多少药水</b>：小苗 1~2 斤 ｜ 小树 10~20 斤 ｜ 大树 30~40 斤，沿「树枝滴水的圈」挖浅沟慢慢浇（见图 5-2）。<b>7~10天浇一次，连浇2~3次</b>；浇完几天别放大水浇，会把药冲淡<sup><a href="#ref">[12]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">第4步 · 死树处理 + 病窝消毒</div><div class="bd">救不活的枯树：<b>整棵挖掉、挑出园子烧了</b>，根别留在土里；树坑撒<b>生石灰1~2斤</b>，翻起来晒太阳，<b>歇半年再补苗</b><sup><a href="#ref">[5]</a></sup>。剪刀锄头用酒精擦或火烧一下再碰好树，别把病菌带过去。</div></div></div>
+    <div class="st"><div><div class="tt">第5步 · 养回来 + 请好菌进土</div><div class="bd">冒新梢、叶转绿了，就少少施点肥，叶面喷点生根的（海藻酸那类）；然后灌<b>「好菌」</b>（枯草芽孢杆菌、木霉菌）把土养回来<sup><a href="#ref">[5][12]</a></sup>——杀菌药和活菌要<b>错开7天以上</b>，不然好菌也被药打死（用法见下面「两种好菌」）。</div></div></div>
   </div>
 
   <div class="fig">
@@ -499,69 +501,69 @@ figure.ph.missing .slot{display:flex}
     <g font-size="12.5" fill="#52514e">
       <text x="290" y="60" font-weight="700" fill="#22211e">树冠</text>
       <text x="290" y="150" font-weight="700" fill="#22211e">树干</text>
-      <text x="300" y="176" fill="#c0392b" font-weight="700">禁浇区（贴干浇灌无效且伤干）</text>
-      <text x="146" y="286" font-weight="700" fill="#b05a20">环形灌药沟 · 滴水线下</text>
-      <text x="146" y="304">挖 10–15cm 浅沟，药液分次浇入</text>
-      <text x="146" y="322">渗完再补，直至定量用完</text>
-      <text x="30" y="368">每株药液量：幼苗 0.5–1kg ｜ 幼树 5–10kg ｜ 成树 15–20kg</text>
-      <text x="30" y="392" fill="#8a5a33">7–10 天 1 次 × 2–3 次；灌后数日勿大水漫灌</text>
+      <text x="300" y="176" fill="#c0392b" font-weight="700">别浇这里！贴树干浇，药到不了根</text>
+      <text x="146" y="286" font-weight="700" fill="#b05a20">沿「树枝滴水的圈」挖浅沟灌药</text>
+      <text x="146" y="304">沟挖三四寸深，药水分几次浇</text>
+      <text x="146" y="322">渗完再补，浇够数为止</text>
+      <text x="30" y="368">每棵浇多少：小苗 1~2 斤 ｜ 小树 10~20 斤 ｜ 大树 30~40 斤</text>
+      <text x="30" y="392" fill="#8a5a33">7~10 天浇 1 次、连浇 2~3 次；浇完几天别放大水</text>
     </g>
   </svg>
-  <div class="fig"><div class="cap">图 5-2 · 灌根操作示意：药要浇在吸收根集中的滴水线环沟里，不是浇在树头。</div></div>
+  <div class="fig"><div class="cap">图 5-2 · 灌药水要浇在「树枝滴水的圈」上挖的浅沟里，不是浇树头——根喝水的毛根都长在那圈上。</div></div>
   </div>
 
-  <h3>生物组合疗法：哈茨木霉 × 枯草芽孢杆菌</h3>
-  <p>治根腐不是只有化学药一条路。<b>哈茨木霉（真菌）＋枯草芽孢杆菌（细菌）</b>是目前应用最广的生防组合：一寄一抗、一慢一快，双通道压制土传病菌，还能促根养土<sup><a href="#ref">[20][21]</a></sup>。田间试验中，两菌联合施用的防病与促生效果均优于单菌<sup><a href="#ref">[22]</a></sup>。</p>
+  <h3>两种好菌：哈茨木霉 × 枯草芽孢杆菌</h3>
+  <p>治烂根不是光靠药。<b>哈茨木霉</b>像住进土里的「猎人」，专门缠住病菌把它吃掉；<b>枯草芽孢杆菌</b>像在根边安家的「保安」，抢地盘、赶病菌，还顺手喂肥壮根。一慢一快、一攻一守，搭配着用最好<sup><a href="#ref">[20][21]</a></sup>——地里试过，两个一起用比单用一个强<sup><a href="#ref">[22]</a></sup>。</p>
   <div class="grid2">
-    <div class="card"><div class="h">🍄 哈茨木霉（真菌 · 持效长）</div><ul><li><b>重寄生</b>：直接缠绕、溶解病原真菌的菌丝</li><li>分泌几丁质酶等破坏病菌细胞壁——<b>对镰刀菌类真菌性根腐针对性强</b><sup><a href="#ref">[23]</a></sup></li><li>定植慢但持效久；亩用量比枯草芽孢杆菌省（约 1 斤 vs 1.5–2 斤）<sup><a href="#ref">[21]</a></sup></li></ul></div>
-    <div class="card"><div class="h">🦠 枯草芽孢杆菌（细菌 · 见效快）</div><ul><li>分泌<b>枯草菌素、抗菌蛋白、有机酸</b>，抑菌并溶菌<sup><a href="#ref">[23]</a></sup></li><li>在根际形成<b>生物膜快速占位</b>，抢走病菌生态位</li><li><b>促生</b>：解磷促氮、壮根抗逆；繁殖快，持效相对短<sup><a href="#ref">[21]</a></sup></li></ul></div>
+    <div class="card"><div class="h">🍄 哈茨木霉（真菌 · 管得久）</div><ul><li>直接<b>缠住病菌、把它化掉</b></li><li>对付烂根病（镰刀菌那种）<b>最对路</b><sup><a href="#ref">[23]</a></sup></li><li>住进来慢，但住下来<b>管得久</b>；用量省——一亩地1斤，抵枯草的1斤半到2斤<sup><a href="#ref">[21]</a></sup></li></ul></div>
+    <div class="card"><div class="h">🦠 枯草芽孢杆菌（细菌 · 来得快）</div><ul><li>分泌「枯草菌素」这类东西，<b>抑住病菌、化掉病菌</b><sup><a href="#ref">[23]</a></sup></li><li>在根边结一层<b>保护膜占地盘</b>，病菌挤不进来</li><li>还<b>壮根促长</b>；来得快，走得也快<sup><a href="#ref">[21]</a></sup></li></ul></div>
   </div>
   <table>
-    <tr><th style="width:150px">场景</th><th>用法（以产品标签为准）</th></tr>
-    <tr><td><b>① 轻症治疗</b></td><td>两菌 <b>300–500 倍液灌根</b><sup><a href="#ref">[20]</a></sup>，每株药液量与化学灌根同档（幼苗 0.5–1kg / 幼树 5–10kg / 成树 15–20kg），<b>间隔 5–7 天再灌一次、连用 2 次</b>；灌后保持土壤湿润，利于活菌定植</td></tr>
-    <tr><td><b>② 化疗后接力</b></td><td>化学灌根（恶霉灵等）结束 <b>≥7 天</b>后，用本组合灌 1–2 次，重建根际有益菌群——杀菌剂不分好坏菌全杀，不接有益菌的病土很快复发（即 SOP Step 5 的展开）</td></tr>
-    <tr><td><b>③ 日常预防</b></td><td>定植前用哈茨木霉 <b>100 倍液蘸根 10–20 分钟</b>；改土时与腐熟有机肥 <b>1:50 混合沟施</b><sup><a href="#ref">[23]</a></sup>；每年 5 月雨季前与秋季各全园灌一次</td></tr>
+    <tr><th style="width:150px">什么时候用</th><th>怎么用（药袋上写多少就按多少）</th></tr>
+    <tr><td><b>① 病不重，直接治</b></td><td>两种菌<b>1斤兑300~500斤水灌根</b><sup><a href="#ref">[20]</a></sup>，每棵水量和灌药一样（小苗1~2斤 / 小树10~20斤 / 大树30~40斤），<b>过5~7天再灌一次、连着2次</b>；灌完保持土潮乎乎的，菌才住得下</td></tr>
+    <tr><td><b>② 打完药以后接上</b></td><td>杀菌药灌完<b>等够7天</b>，再用好菌灌1~2次，把好菌请回土里——杀菌药好坏通杀，不请好菌回来，这土很快又犯病（就是上面第5步的展开）</td></tr>
+    <tr><td><b>③ 平时防病</b></td><td>种树前用哈茨木霉<b>兑100倍水蘸根10~20分钟</b>；改土时按1:50拌进沤熟的农家肥，开沟施<sup><a href="#ref">[23]</a></sup>；每年5月雨季前、秋天，各全园灌一次</td></tr>
   </table>
-  <div class="note"><span class="h">⚙ 使用要领（活菌不是农药，用法决定成败）</span>① 与化学杀菌剂<b>错开 ≥7 天</b>——多数杀菌剂会直接杀死活菌；② 两菌之间可同桶现配现灌，也可错开 3 天交替；③ 先用少量水把菌粉化开、再兑足水量，<b>现配现用</b>，开封后尽快用完；④ 选早晨或傍晚浇施，务必浇透到根际（滴水线环沟，同图 5-2）；⑤ 土壤有有机质菌才繁殖，配合腐熟有机肥效果翻倍；⑥ 海口地温常年 20–30℃，正处两菌适宜定植温度区间<sup><a href="#ref">[23]</a></sup>。</div>
-  <div class="note red"><span class="h">⚠ 清醒看边界</span>生物组合的强项是<b>轻症治疗、预防和复壮</b>；急性重症（成片黄化萎蔫、雨季爆发期）单靠它压不住——按 SOP 先化学灌根控住，7 天后生物接力。同样别把它当「神药」无限灌，源头预防逻辑（减病源·养土·控水·护根）永远在生物菌之上。</div>
+  <div class="note"><span class="h">⚙ 使用要领（活菌不是农药，用法决定成败）</span>① 和杀菌药<b>错开7天以上</b>——杀菌药见菌就杀；② 两种菌可以一桶现配现灌，也可以错3天轮流；③ 菌粉先用一点水化开，再兑足水量，<b>现配现用</b>，开袋尽快用完；④ 一早一傍晚浇，浇透到根（沿滴水那圈，同图 5-2）；⑤ 土里有沤熟的农家肥，菌才繁殖，配着用效果翻倍；⑥ 海口地温常年20~30℃，正是菌爱住的温度<sup><a href="#ref">[23]</a></sup>。</div>
+  <div class="note red"><span class="h">⚠ 什么时候不能光靠它</span>好菌的强项是<b>病轻时、防病、养回来</b>。病来得凶——一片一片蔫、雨季里爆发——光靠它压不住：先按五步用药压住，过7天再上好菌。也别当神药天天灌，下面那四句话，永远比灌菌重要。</div>
 
-  <h3>根腐病预防体系（雨季前完成）</h3>
+  <h3>雨季前要把这些做完</h3>
   <div class="grid2">
-    <div class="card"><div class="h">🕳 工程预防</div><ul><li>起垄 + 三级沟（第3章），黏重土掺砂改土</li><li>每年 <b>4 月底前</b>清淤检修全部排水沟</li><li>低洼易涝点单独开深沟或改种</li></ul></div>
-    <div class="card"><div class="h">💊 药剂预防</div><ul><li>5 月雨季来临前：<b>50% 多菌灵 500 倍</b>全园灌根一次（移栽后亦可每 30–40 天定期预防<sup><a href="#ref">[12]</a></sup>）</li><li>历史病区：恶霉灵 1000 倍重点灌</li></ul></div>
-    <div class="card"><div class="h">🌱 生物预防</div><ul><li>枯草芽孢杆菌 / 木霉菌剂 + 腐熟有机肥养土</li><li>与杀菌剂错开 ≥7 天</li></ul></div>
-    <div class="card"><div class="h">👀 巡查制度</div><ul><li>雨季<b>每周一巡</b>，台风/暴雨后 48 小时内加巡</li><li>看叶色（下部黄化）、看地（积水痕迹）、扒土抽查根颈</li><li>发现一株处理一株，登记台账</li></ul></div>
+    <div class="card"><div class="h">🕳 沟要通</div><ul><li>起垄+三条沟（第3章），黏土掺沙</li><li>每年<b>4月底前</b>把所有排水沟清淤修好</li><li>洼地易淹的，单独开深沟，或干脆别种</li></ul></div>
+    <div class="card"><div class="h">💊 药要先下</div><ul><li>5月雨季来前：<b>50%多菌灵兑500斤水</b>全园灌一遍（移栽后也可每30~40天防一次<sup><a href="#ref">[12]</a></sup>）</li><li>发过病的地：恶霉灵兑1000斤水重点灌</li></ul></div>
+    <div class="card"><div class="h">🌱 菌要养上</div><ul><li>枯草芽孢杆菌/木霉菌＋沤熟农家肥养土</li><li>和杀菌药错开7天以上</li></ul></div>
+    <div class="card"><div class="h">👀 人要勤看</div><ul><li>雨季<b>每周巡一次</b>，台风暴雨后48小时内加巡</li><li>看叶（下面黄没黄）、看地（有没有泡水印）、挖土抽查树蔸</li><li>见一棵治一棵，随手记账</li></ul></div>
   </div>
 
-  <h3>源头预防四步法：养土 · 护根 · 控环境</h3>
-  <p>土传病害（根腐、枯萎、猝倒、茎基腐）最难的不是治疗，而是<b>源头预防</b>——等看到死苗、黄叶、根腐再处理，往往已经晚了。病菌长期藏在<b>土壤、病残体甚至带菌肥料</b>里，遇到高温高湿、连作重茬、积水、根系受伤就爆发<sup><a href="#ref">[19]</a></sup>。记住口诀：<b>「防土传，不只靠药，重点在养土、护根、控环境。」</b></p>
+  <h3>防病四句话：减病源、养好土、控好水、护好根</h3>
+  <p>土里传的病（烂根、枯萎、猝倒这些），难就难在——<b>等看见死苗黄叶再治，就晚了</b>。病菌平时躲在<b>土里、烂在地里的病枝病根里、没沤熟的肥里</b>，天一热、雨一多、连着种、地积水、根受伤，它就炸<sup><a href="#ref">[19]</a></sup>。记住一句话：<b>「防土传，别光靠药；养好土、护好根、控好水。」</b></p>
   <table>
-    <tr><th style="width:120px">步骤</th><th>具体做法（海口奇楠园对照）</th></tr>
-    <tr><td><b>① 减病源</b></td><td>前茬病株、残根、病枝叶<b>及时清出园外烧毁，严禁直接翻进土里</b>——翻埋等于给病菌留「老窝」<sup><a href="#ref">[19]</a></sup>。老苗床与旧园地补植前先做土壤消毒（生石灰翻晒/太阳能闷土/恶霉灵处理）。奇楠是多年生乔木虽不轮作，但<b>补植位＝重茬位</b>，是全园风险最高的点：病穴按 SOP Step 4 休耕消毒半年后再补。</td></tr>
-    <tr><td><b>② 养土</b></td><td>土壤不是越肥越好，<b>要让根能正常呼吸</b>：板结、透气差、盐分累积的地块根系弱、抗病力低<sup><a href="#ref">[19]</a></sup>。增施充分腐熟的有机质改善团粒结构；黏重砖红壤掺砂；长期偏施化肥的园地逐年提高有机质比例——有机肥未腐熟＝带菌＋烧根双重风险。</td></tr>
-    <tr><td><b>③ 控水</b></td><td><b>控水比补药更重要</b>：很多根腐本质是积水缺氧后诱发，<b>根系长期泡水比缺肥更危险</b><sup><a href="#ref">[19]</a></sup>。海口基地的第一预防就是排水——三级沟常备常清（第3章）、雨季周巡（第5章）、台风后 48 小时排干（第6章）。</td></tr>
-    <tr><td><b>④ 护根</b></td><td><b>提前护根，而不是发病后救根</b>。三个关键窗口<sup><a href="#ref">[19]</a></sup>：<b>定植前</b>（净土整地＋无病壮苗，验根系再下地）→ <b>缓苗期</b>（浇透定根水但禁肥、不摇动，第3章）→ <b>根系恢复期</b>（台风后/重剪后/灌根治疗后，海藻酸类生根剂＋生物菌肥帮根群重建）。日常农事不伤根：施肥离干、近蔸浅锄、雨天不进园踩踏。</td></tr>
+    <tr><th style="width:110px">第几句</th><th>具体怎么做</th></tr>
+    <tr><td><b>① 减病源</b></td><td>病树的枝、根、叶，<b>捡出园子烧掉，千万别翻埋进土里</b>——埋了等于给病菌留窝<sup><a href="#ref">[19]</a></sup>。老苗床、要补苗的坑，先消毒（撒石灰翻晒 / 闷太阳 / 恶霉灵处理）。奇楠一种几十年不换地，但<b>补苗的坑就是「重茬坑」，全园数它最险</b>：照第4步歇半年、消好毒再补。</td></tr>
+    <tr><td><b>② 养好土</b></td><td>地不是越肥越好，<b>要根喘得上气</b>：板结、不透气、盐分高的地，根就弱，病就爱来<sup><a href="#ref">[19]</a></sup>。多上沤透的农家肥，黏土掺沙；长年光撒化肥的地，一年年把农家肥的比例加回去——生肥＝带菌＋烧根，两头都是祸。</td></tr>
+    <tr><td><b>③ 控好水</b></td><td><b>控水比补药还重要</b>：好多烂根是泡出来的——<b>根长期泡水，比缺肥危险得多</b><sup><a href="#ref">[19]</a></sup>。海口第一防就是排水：三条沟常年清着（第3章）、雨季每周巡（第5章）、台风后48小时放干（第6章）。</td></tr>
+    <tr><td><b>④ 护好根</b></td><td><b>提前护根，不是烂了再救</b>。三个时机要抓住<sup><a href="#ref">[19]</a></sup>：<b>下种前</b>（净土＋壮苗，看好了根再下地）→ <b>缓苗那一个月</b>（水浇透但禁肥、别摇，第3章）→ <b>根缓劲时</b>（台风后、重剪后、灌药后，用生根剂＋好菌帮根重建）。平时干活别伤根：施肥离树头远点、树蔸边浅锄、雨天别进园踩。</td></tr>
   </table>
-  <div class="note red"><span class="h">⚠ 误区：灌根越频繁越「安全」？</span>长期单一、高频灌杀菌剂会催生抗药性，还会杀伤土壤有益菌群<sup><a href="#ref">[19]</a></sup>。本手册全部灌根方案都是「7–10 天 × 2–3 次」的脉冲式治疗，见效即止，不是无限连灌；预防靠养土护根控环境，不靠反复灌药。注意轮换用药，治疗与生物菌剂错开 ≥7 天。</div>
-  <div class="note"><span class="h">🧮 风险快速自评（四条中两条即预警）</span>连作/重茬补植位多 ＋ 雨水多 ＋ 土壤板结 ＋ 死苗逐年增多 ＝ 土传病菌已在积累<sup><a href="#ref">[19]</a></sup>。对策是在下个雨季前完成源头处理（清残体＋改土＋病区消毒），只加药加量是压不住的。</div>
+  <div class="note red"><span class="h">⚠ 别信「药灌得越勤越保险」</span>一种药用到到底，病菌就认得它了（有了抗药性），土里的好菌也被杀光<sup><a href="#ref">[19]</a></sup>。本手册的灌药都是「7~10天一次×2~3次」，压住就停；防病靠上面四句话，不靠天天灌药。</div>
+  <div class="note"><span class="h">🧮 掐指一算（中两条就要警觉）</span>补苗坑多 ＋ 雨多 ＋ 地板结 ＋ 死苗一年比一年多 ＝ 病菌正在土里攒着<sup><a href="#ref">[19]</a></sup>。办法：趁下个雨季来之前，把源头功夫做掉（清病残＋改土＋病区消毒）——光加药加量，压不住。</div>
 
   <h3>其他病害</h3>
   <table>
-    <tr><th>病害</th><th>识别与诱因</th><th>防治</th></tr>
-    <tr><td><b>幼苗枯萎病<br>（猝倒类）</b></td><td>苗床幼苗成片枯萎死亡；老苗床、排水不良、过密易发<sup><a href="#ref">[5]</a></sup></td><td>种植前消毒苗床、合理密植；拔除病株；<b>70% 敌克松 1000–1500 倍</b>或<b>50% 多菌灵 800 倍</b>淋土 2–3 次，间隔 7–10 天<sup><a href="#ref">[5]</a></sup></td></tr>
-    <tr><td><b>炭疽病</b></td><td>叶面褐色小点→圆形/轮纹状病斑，重时落叶；阴雨潮湿、露水大时高发<sup><a href="#ref">[5]</a></sup></td><td>清病叶病枝降湿；发病初期喷 <b>80% 炭疽福美 600–700 倍</b>或<b>75% 百菌清 400–600 倍</b>，连喷 2–3 次（7–10 天间隔）<sup><a href="#ref">[5]</a></sup></td></tr>
-    <tr><td><b>白绢病</b></td><td>茎基部白色绢丝状菌丝、菜籽状菌核，苗木根颈部受害</td><td>选健康苗；清除病残体杂草；注意排水增施有机肥<sup><a href="#ref">[14]</a></sup>；栽前土壤五氯硝基苯消毒<sup><a href="#ref">[15]</a></sup></td></tr>
-    <tr><td><b>黄化</b></td><td>新叶黄、脉间黄，多缺铁/缺氮或土壤积水、板结引起</td><td>先查排水（积水性黄化常被误当缺肥越施越死）；叶面补铁+薄施氮；松土透气</td></tr>
+    <tr><th>什么病</th><th>怎么认</th><th>怎么治</th></tr>
+    <tr><td><b>幼苗枯萎病</b>（猝倒）</td><td>苗床上成片倒苗死苗；老苗床、排水差、种太密容易得<sup><a href="#ref">[5]</a></sup></td><td>种前苗床消毒、别种太密；病苗拔掉；<b>70%敌克松兑1000~1500斤水</b>或<b>50%多菌灵兑800斤水</b>淋土2~3次，隔7~10天<sup><a href="#ref">[5]</a></sup></td></tr>
+    <tr><td><b>炭疽病</b></td><td>叶子起褐色小点，长成圆斑、一圈一圈的，重了掉叶；天潮、露水大时闹得凶<sup><a href="#ref">[5]</a></sup></td><td>摘病叶病枝、园里通风降湿；刚发病就喷<b>80%炭疽福美兑600~700斤水</b>或<b>75%百菌清兑400~600斤水</b>，连打2~3次（隔7~10天）<sup><a href="#ref">[5]</a></sup></td></tr>
+    <tr><td><b>白绢病</b></td><td>树蔸上长白丝、油菜籽样的小颗粒</td><td>挑没病的苗种；清干净杂草烂叶；注意排水、多上农家肥<sup><a href="#ref">[14]</a></sup>；种前土里撒五氯硝基苯消毒<sup><a href="#ref">[15]</a></sup></td></tr>
+    <tr><td><b>黄化（叶发黄）</b></td><td>新叶黄、叶肉黄筋还绿——多是缺铁缺氮，或地积水、板结憋的</td><td><b>先查水！</b>积水憋黄的，最容易被当成缺肥，越喂越死；叶面补点铁肥、少少施点氮；把土锄松</td></tr>
   </table>
 
   <h3>主要虫害</h3>
   <table>
-    <tr><th>虫害</th><th>为害</th><th>防治</th></tr>
-    <tr><td><b>天牛</b></td><td>幼虫从茎干、枝条或茎基蛀入咬食木质部，重则整株枯死<sup><a href="#ref">[5]</a></sup></td><td>人工捕杀卵块幼虫；发现蛀孔用注射器注入<b>80% 敌敌畏 800–1000 倍</b>后黄泥封口<sup><a href="#ref">[5]</a></sup>；灯诱成虫（7–8月成虫期）</td></tr>
-    <tr><td><b>卷叶虫</b></td><td>夏秋幼虫吐丝卷叶蛀食叶肉，重时吃光叶片<sup><a href="#ref">[5]</a></sup></td><td>及时剪除卷叶集中深埋；卷叶前/卵孵化期喷<b>25% 杀虫脒 500 倍</b>或<b>80% 敌敌畏 600–1000 倍</b>，5–7 天一次×2–3 次<sup><a href="#ref">[5]</a></sup></td></tr>
-    <tr><td><b>金龟子</b></td><td>抽梢期、花期食害嫩芽嫩梢花朵<sup><a href="#ref">[5]</a></sup></td><td>人工捕杀；喷<b>80% 敌敌畏 1000 倍</b><sup><a href="#ref">[5]</a></sup>；黑光灯/频振灯诱杀</td></tr>
+    <tr><th>什么虫</th><th>怎么坏</th><th>怎么治</th></tr>
+    <tr><td><b>天牛</b>（钻心虫）</td><td>幼虫从树干、树枝或树蔸钻进去啃木头，重的整棵枯死<sup><a href="#ref">[5]</a></sup></td><td>人工挖卵捉虫；见虫洞，拿注射器往洞里打<b>80%敌敌畏兑800~1000斤水</b>的药水，再拿黄泥封口<sup><a href="#ref">[5]</a></sup>；7~8月成虫出来时点灯诱</td></tr>
+    <tr><td><b>卷叶虫</b></td><td>夏秋天幼虫把叶子卷起来躲里面啃，重的把叶吃光<sup><a href="#ref">[5]</a></sup></td><td>卷起来的叶子剪掉、集中深埋；还没卷叶或刚出小虫时喷<b>25%杀虫脒兑500斤水</b>或<b>80%敌敌畏兑600~1000斤水</b>，5~7天一次、打2~3次<sup><a href="#ref">[5]</a></sup></td></tr>
+    <tr><td><b>金龟子</b></td><td>发梢、开花时啃嫩芽嫩梢和花<sup><a href="#ref">[5]</a></sup></td><td>人工捉；喷<b>80%敌敌畏兑1000斤水</b><sup><a href="#ref">[5]</a></sup>；点灯诱</td></tr>
   </table>
-  <div class="note"><span class="h">⚠ 用药安全总则</span>轮换用药防抗性；<b>大面积使用前先小面积试 3–5 株</b>观察 3 天；严格按标签倍数与安全间隔期；敌敌畏等有机磷高温天慎用、采收前停用；生物制剂与化学杀菌剂错开。</div>
+  <div class="note"><span class="h">⚠ 打药安全，记住四条</span>① 换着药打，别一种用到到底；② <b>大面积打之前，先拿3~5棵试3天</b>；③ 严格按瓶子上写的兑水，收香前按规定停药；④ 敌敌畏大热天中午别打，杀菌药和活菌错开用。</div>
 </section>
 
 <!-- ============ 6 台风雨季 ============ -->
@@ -592,29 +594,29 @@ figure.ph.missing .slot{display:flex}
       <text x="330" y="314">④ 绑扎固定幼苗/苗床</text>
     </g>
   </svg>
-  <div class="cap">图 6-1 · 幼树三角支撑加固。3 年内幼树是倒伏主力，支撑保留到胸径 8cm 以上。</div>
+  <div class="cap">图 6-1 · 小树三角撑加固。头3年的小树最容易吹倒，撑杆留到树干长到碗口粗再拆。</div>
   </div>
 
-  <h3>台风/暴雨后 48 小时 SOP（防根腐爆发的黄金窗口）</h3>
+  <h3>台风/暴雨过后 48 小时，照这个顺序抢</h3>
   <div class="sop">
-    <div class="st hot"><div><div class="tt">0–12h · 排水</div><div class="bd">所有沟渠满负荷排水，涝渍地块抽水；<b>积水每多泡一小时，根腐风险指数级上升</b>。</div></div></div>
-    <div class="st hot"><div><div class="tt">12–24h · 洗叶扶树</div><div class="bd">被泥浆糊住的叶片用清水冲洗恢复光合；歪倒幼树趁土湿软扶正培土踩实（勿拉断根系），重歪倒的适度修剪后再扶；无法扶正的截干促萌。</div></div></div>
-    <div class="st"><div><div class="tt">24–48h · 伤口处理 + 全园杀菌</div><div class="bd">锯平断枝（切口平滑不劈裂），全园喷一次保护性杀菌剂（如百菌清/多菌灵常规倍数）防真菌从伤口入侵；大切口涂愈合保护剂。扶正伤根的树按第5章 SOP 灌根一次防根腐。</div></div></div>
-    <div class="st"><div><div class="tt">48h 后 · 根外追肥 + 复查</div><div class="bd">叶面喷 0.2–0.3% 磷酸二氢钾 + 0.3% 尿素帮树体回劲；一周后复查歪倒扶正树和积水区，出现黄化萎蔫立即进入根腐急救流程。</div></div></div>
+    <div class="st hot"><div><div class="tt">头半天 · 把水放干</div><div class="bd">所有沟渠开足放水，泡着的地抽水；<b>水多泡一个钟头，烂根的风险就翻着倍涨</b>。</div></div></div>
+    <div class="st hot"><div><div class="tt">12~24小时 · 洗叶、扶树</div><div class="bd">糊满泥的叶子用清水冲干净（叶子糊着泥就晒不了太阳）；歪倒的小树趁土软扶正、培土踩实（轻轻扶，别拉断根）；歪得狠的先剪掉一部分枝再扶；扶不动的从根上锯掉，让他重新发。</div></div></div>
+    <div class="st"><div><div class="tt">24~48小时 · 处理伤口 + 全园打一遍杀菌药</div><div class="bd">断枝锯平（切口要平，别劈裂），全园喷一次保护性杀菌药（百菌清/多菌灵，按瓶子上的倍数），别让病菌从伤口钻进去；大切口涂愈合剂。扶正时伤了根的树，照第5章灌一次药防烂根。</div></div></div>
+    <div class="st"><div><div class="tt">48小时后 · 叶面补肥 + 再查一遍</div><div class="bd">叶面喷 0.2~0.3% 磷酸二氢钾加 0.3% 尿素，帮树缓劲（按说明书剂量）；过一周再看一遍歪树和泡过水的地方，见黄见蔫，马上进第5章急救。</div></div></div>
   </div>
-  <div class="note green"><span class="h">🌧 雨季日常三条铁律</span>① 每周巡沟一次，雨后 2 小时排干积水；② 雨天不进园踩踏（踏实土壤+传播病菌）；③ 雨季施肥改薄施、远离树干，杜绝生粪。</div>
+  <div class="note green"><span class="h">🌧 雨季三条铁律</span>① 每周巡一遍沟，雨停2小时把水排干；② 下雨天不进园里踩（把土踩实＋带病菌走）；③ 雨季喂肥要少、要离树头远，生粪说什么都不能用。</div>
 </section>
 
 <!-- ============ 7 结香管理 ============ -->
 <section id="ch7">
   <h2><span class="no">第 7 章</span>结香管理</h2>
-  <h3>奇楠的核心优势：早结香、快回报</h3>
-  <p>嫁接奇楠<b>种后 3–5 年，用普通电钻打孔即可结香，结香 2–3 年形成较高质量沉香</b><sup><a href="#ref">[1]</a></sup>；行业口径「3 年结香、5 年结油」<sup><a href="#ref">[2]</a></sup>，全周期约 5–6 年<sup><a href="#ref">[4]</a></sup>，而普通白木香自然结香需数十年。</p>
-  <h3>造香时机与树体准备</h3>
+  <h3>奇楠的看家本事：结香早、来钱快</h3>
+  <p>嫁接的奇楠，<b>种3~5年，拿普通电钻在树上打个孔就能结香；再过2~3年，就是好香</b><sup><a href="#ref">[1]</a></sup>。行话叫「3年结香、5年结油」<sup><a href="#ref">[2]</a></sup>，前后约5~6年见回头钱<sup><a href="#ref">[4]</a></sup>——普通沉香等香要等几十年。</p>
+  <h3>什么时候可以打孔</h3>
   <ul>
-    <li><b>树龄/规格</b>：胸径 8cm 以上、树势健壮（约 5–6 年）；循环结香法建议 8 年以上、直径 12–15cm<sup><a href="#ref">[16]</a></sup>；</li>
-    <li><b>停肥控势</b>：造香前一年停止施肥，减缓树势促使养分转向结香（地方标准要求<sup><a href="#ref">[9]</a></sup>）；</li>
-    <li><b>病树不造香</b>：根腐病树先治好再打孔——伤口+弱树=病害加速器。</li>
+    <li><b>树要够壮</b>：树干有碗口粗（8公分以上）、树势旺（约5~6年）；想循环打孔采香的，最好8年以上、12~15公分粗<sup><a href="#ref">[16]</a></sup>；</li>
+    <li><b>提前一年停肥</b>：树缓下来，养分才转去结香（标准里写的<sup><a href="#ref">[9]</a></sup>）；</li>
+    <li><b>病树别打孔</b>：烂根的树先治好再说——带伤的树再打孔，等于催命。</li>
   </ul>
   <div class="fig">
   <svg viewBox="0 0 720 410" role="img" aria-label="打孔结香示意图">
@@ -639,13 +641,13 @@ figure.ph.missing .slot{display:flex}
       <text x="42" y="118" font-size="12" fill="#52514e" text-anchor="middle">深 5–8cm · 不穿透</text>
     </g>
   </svg>
-  <div class="cap">图 7-1 · 打孔结香示意（主流做法）：自树干基部向上螺旋布孔，可滴注菌剂/营养液促香；结香 2–3 年后采香，树势恢复后可再打孔（往复循环结香<sup><a href="#ref">[16]</a></sup>）。造香批次挂牌记录日期，防混批。</div>
+  <div class="cap">图 7-1 · 打孔结香（现在通行的做法）：从树干底下往上一圈圈错开打孔，孔里可以滴菌液或营养水催香；过2~3年收香，树缓过来还能再打（循环结香<sup><a href="#ref">[16]</a></sup>）。哪天打的孔挂个牌记日子，别搞混。</div>
   </div>
-  <h3>其他造香方式（了解即可）</h3>
+  <h3>别的造香法子（知道就行）</h3>
   <ul>
-    <li><b>传统砍伤/火烙法</b>：10 年以上或径 20cm 以上树，剥皮晒干后自树干至树高 50–60% 处火烧，6–12 个月创伤周围结香<sup><a href="#ref">[17]</a></sup>——伤树重，奇楠园一般不用；</li>
-    <li><b>菌液诱导 / 输液法</b>：孔内接入专用菌剂或输营养液强制结香，周期 3–10 年内可控<sup><a href="#ref">[18]</a></sup>；</li>
-    <li>无论哪种方式，<b>强树结好香</b>：树势管理（前 6 章）就是结香管理的一部分。</li>
+    <li><b>老法砍伤火烧</b>：10年以上、20公分粗的树，剥皮晒干后从树干往上烧到树高一半多一点，过6~12个月伤口周围结香<sup><a href="#ref">[17]</a></sup>——太伤树，奇楠园一般不用；</li>
+    <li><b>灌菌液、输液</b>：往孔里灌专用菌剂或营养液催香，3~10年内可控<sup><a href="#ref">[18]</a></sup>；</li>
+    <li>不管哪样，<b>树壮才有好香</b>——前6章把树伺候好，就是最好的结香管理。</li>
   </ul>
 </section>
 
@@ -653,42 +655,62 @@ figure.ph.missing .slot{display:flex}
 <section id="ch8">
   <h2><span class="no">第 8 章</span>海口版农事日历（12 月）</h2>
   <div class="cal">
-    <div class="mon"><div class="mh"><span class="m">1月</span><span class="w dry">旱</span><span class="w cool">偶寒潮</span></div><ul><li>幼苗防寒：覆盖/风障，夜间罩膜</li><li>清园：清病残枝叶烧毁</li><li>检修农具、排水设施</li><li>制定全年管理计划</li></ul><div class="risk">寒流冷风袭击幼苗死苗</div></div>
-    <div class="mon"><div class="mh"><span class="m">2月</span><span class="w dry">旱季尾</span></div><ul><li>春梢前施肥：腐熟有机肥水</li><li>育苗/嫁接准备，购苗订苗</li><li>补植缺株的挖穴改土</li></ul><div class="risk">购到带病苗（验嫁接口与根系）</div></div>
-    <div class="mon"><div class="mh"><span class="m">3月</span><span class="w rain">转湿</span></div><ul><li><b>春植黄金期开始（3–5月）</b></li><li>定植浇透定根水，连续浇水一周</li><li>新植树遮阴安排</li></ul><div class="risk">定根水不足、栽后摇苗</div></div>
-    <div class="mon"><div class="mh"><span class="m">4月</span><span class="w rain">雨季前</span></div><ul><li>完成春季定植</li><li><b>月底前清淤检修全部排水沟</b></li><li>备防台物资（支撑杆、绑带）</li></ul><div class="risk">排水沟没清就进雨季</div></div>
-    <div class="mon"><div class="mh"><span class="m">5月</span><span class="w rain">雨季始</span><span class="w wind">台风季始</span></div><ul><li><b>预防性灌根</b>：多菌灵500倍全园</li><li>幼树加固支撑</li><li>防金龟子（抽梢期）</li><li>开始每周巡园查黄化</li></ul><div class="risk">根腐病进入高发窗口</div></div>
-    <div class="mon"><div class="mh"><span class="m">6月</span><span class="w rain">雨季</span></div><ul><li>巡沟排水，雨后2h排干</li><li>伏旱前第一次松土除草</li><li>监控炭疽病、卷叶虫</li></ul><div class="risk">积水沤根；炭疽病高湿发作</div></div>
-    <div class="mon"><div class="mh"><span class="m">7月</span><span class="w rain">雨季</span><span class="w wind">台风高发</span></div><ul><li>台风前：加固、疏枝、预降水位</li><li>天牛成虫期灯诱捕杀</li><li>雨后补排涝、防根腐</li></ul><div class="risk">台风倒伏断枝</div></div>
-    <div class="mon"><div class="mh"><span class="m">8月</span><span class="w rain">台风最集中</span></div><ul><li><b>台风后48小时SOP</b>（第6章）</li><li>果实成熟（8–9月）采种即播</li><li>灾后全园杀菌一次</li></ul><div class="risk">风后涝渍→根腐爆发</div></div>
-    <div class="mon"><div class="mh"><span class="m">9月</span><span class="w rain">降雨峰值</span><span class="w wind">台风</span></div><ul><li>排涝防根腐（全年最关键月）</li><li>继续采种育苗</li><li>秋季追肥准备</li></ul><div class="risk">236mm月降雨+台风雨叠加</div></div>
-    <div class="mon"><div class="mh"><span class="m">10月</span><span class="w rain">雨季尾</span></div><ul><li>秋季追肥：营养肥每株0.2–0.3kg</li><li>排水设施复检</li><li>警惕秋台风</li></ul><div class="risk">雨季尾声松懈积水</div></div>
-    <div class="mon"><div class="mh"><span class="m">11月</span><span class="w dry">旱季始</span></div><ul><li>秋末冬初第二次松土除草</li><li>清园烧毁病残体</li><li>幼树防寒准备</li></ul><div class="risk">病残体越冬病菌</div></div>
-    <div class="mon"><div class="mh"><span class="m">12月</span><span class="w dry">旱</span></div><ul><li>年终巡查与病株台账复盘</li><li>旱季灌溉安排</li><li>工具消毒保养</li></ul><div class="risk">旱季漏灌幼树停长</div></div>
+    <div class="mon"><div class="mh"><span class="m">1月</span><span class="w dry">旱</span><span class="w cool">偶寒流</span></div><ul><li>小苗防寒：盖膜、挡风</li><li>清园，病枝叶捡出去烧</li><li>修农具、修沟渠</li><li>排全年计划</li></ul><div class="risk">寒流冻小苗</div></div>
+    <div class="mon"><div class="mh"><span class="m">2月</span><span class="w dry">旱季尾</span></div><ul><li>春天发梢前浇一次沤熟的粪水</li><li>育苗、嫁接、订苗</li><li>缺株的挖穴改土</li></ul><div class="risk">买到带病苗（看接口、看根）</div></div>
+    <div class="mon"><div class="mh"><span class="m">3月</span><span class="w rain">转湿</span></div><ul><li><b>种树黄金期（3~5月）</b></li><li>定根水浇透，连浇7天</li><li>新植树安排遮阴</li></ul><div class="risk">定根水没浇透、栽完摇树</div></div>
+    <div class="mon"><div class="mh"><span class="m">4月</span><span class="w rain">雨季前</span></div><ul><li>春植扫尾</li><li><b>月底前把排水沟全清淤修好</b></li><li>备防台风的撑杆、绑带</li></ul><div class="risk">沟没清就进雨季</div></div>
+    <div class="mon"><div class="mh"><span class="m">5月</span><span class="w rain">雨季始</span><span class="w wind">台风季始</span></div><ul><li><b>全园灌一次防病药水</b>（多菌灵兑500斤水）</li><li>小树打撑加固</li><li>防金龟子（发梢期）</li><li>开始每周巡园看黄叶</li></ul><div class="risk">烂根病高发期开始了</div></div>
+    <div class="mon"><div class="mh"><span class="m">6月</span><span class="w rain">雨季</span></div><ul><li>巡沟排水，雨停2小时排干</li><li>入伏前第一次锄草松土</li><li>盯炭疽病、卷叶虫</li></ul><div class="risk">泡根；炭疽病天潮发作</div></div>
+    <div class="mon"><div class="mh"><span class="m">7月</span><span class="w rain">雨季</span><span class="w wind">台风高发</span></div><ul><li>台风来前：加固、疏枝、预降水位</li><li>天牛成虫点灯捉</li><li>雨后排涝</li></ul><div class="risk">台风倒树断枝</div></div>
+    <div class="mon"><div class="mh"><span class="m">8月</span><span class="w rain">台风最集中</span></div><ul><li><b>台风后48小时照第6章抢</b></li><li>果子熟了（8~9月），采种就播</li><li>灾后全园打一遍杀菌药</li></ul><div class="risk">风后泡水，烂根爆发</div></div>
+    <div class="mon"><div class="mh"><span class="m">9月</span><span class="w rain">雨最多</span><span class="w wind">台风</span></div><ul><li>排涝防烂根（全年最要紧的月）</li><li>继续采种育苗</li><li>备秋肥</li></ul><div class="risk">全年雨最多＋台风雨叠着来</div></div>
+    <div class="mon"><div class="mh"><span class="m">10月</span><span class="w rain">雨季尾</span></div><ul><li>秋追肥，每棵四五两到半斤</li><li>排水设施再查一遍</li><li>防秋台风</li></ul><div class="risk">雨季尾巴上松懈积水</div></div>
+    <div class="mon"><div class="mh"><span class="m">11月</span><span class="w dry">旱季始</span></div><ul><li>秋末冬初第二次锄草松土</li><li>清园烧病残</li><li>小树备防寒</li></ul><div class="risk">病残体在地里过冬带菌</div></div>
+    <div class="mon"><div class="mh"><span class="m">12月</span><span class="w dry">旱</span></div><ul><li>年终巡园，病树记账</li><li>旱季浇水排期</li><li>工具消毒保养</li></ul><div class="risk">旱季忘了浇，小树停长</div></div>
   </div>
 </section>
 
 <!-- ============ 9 附录 ============ -->
 <section id="ch9">
   <h2><span class="no">第 9 章</span>附录：用药速查总表与参考资料</h2>
-  <h3>用药速查总表</h3>
+  <h3>买药速查表（拿这张表到农资店，照着配）</h3>
   <table>
-    <tr><th>对象</th><th>药剂与倍数</th><th>用法</th><th>来源</th></tr>
-    <tr><td rowspan="3"><b>根腐病（灌根）</b></td><td>30% 恶霉灵 800–1000 倍</td><td>环形沟灌根，7–10天×2–3次；主流土传病害药剂</td><td>[12][13]</td></tr>
-    <tr><td>70% 敌克松 1000–1500 倍</td><td>淋根/淋土，兼治幼苗枯萎病</td><td>[5]</td></tr>
-    <tr><td>50% 多菌灵 WP 500–800 倍</td><td>灌根治疗 / 500倍移栽后每30–40天预防</td><td>[5][12]</td></tr>
-    <tr><td>根腐重症</td><td>6.25% 精甲·咯菌腈 1500 倍</td><td>贵重树、重症加强灌根</td><td>[12]</td></tr>
-    <tr><td>疑似疫霉类湿腐</td><td>甲霜·恶霉灵 / 精甲·嘧菌酯（按标签）</td><td>恶臭湿腐型根腐快速控制</td><td>[12]</td></tr>
-    <tr><td>病穴消毒</td><td>生石灰 0.5–1kg/穴</td><td>病死株挖除后撒施翻晒，半年后补植</td><td>[5]</td></tr>
-    <tr><td>土壤菌群重建</td><td>枯草芽孢杆菌 / 木霉菌剂</td><td>与杀菌剂错开≥7天</td><td>[5][12]</td></tr>
-    <tr><td>根腐·生物治疗/复壮</td><td>哈茨木霉＋枯草芽孢杆菌 300–500倍灌根</td><td>轻症：5–7天×2次；化疗后≥7天接力；与杀菌剂错开≥7天；现配现用、傍晚浇透</td><td>[20][21][23]</td></tr>
-    <tr><td>幼苗枯萎病</td><td>70% 敌克松 1000–1500 倍 / 50% 多菌灵 800 倍</td><td>淋土 2–3 次，间隔 7–10 天</td><td>[5]</td></tr>
-    <tr><td>炭疽病</td><td>80% 炭疽福美 600–700 倍 / 75% 百菌清 400–600 倍</td><td>发病初期喷施，连 2–3 次</td><td>[5]</td></tr>
-    <tr><td>天牛（蛀孔）</td><td>80% 敌敌畏 800–1000 倍</td><td>注孔后黄泥封口；配合人工捕杀、灯诱</td><td>[5]</td></tr>
-    <tr><td>卷叶虫</td><td>25% 杀虫脒 500 倍 / 80% 敌敌畏 600–1000 倍</td><td>卷叶前或卵孵化期，5–7天×2–3次</td><td>[5]</td></tr>
-    <tr><td>金龟子</td><td>80% 敌敌畏 1000 倍</td><td>人工捕杀+喷施，灯诱</td><td>[5]</td></tr>
+    <tr><th>治什么</th><th>用什么药、兑多少水</th><th>怎么用</th><th>出处</th></tr>
+    <tr><td rowspan="3"><b>烂根病（灌根）</b></td><td>30% 恶霉灵，兑800~1000斤水</td><td>沿滴水圈浅沟灌根，7~10天一次×2~3次；土里传的病最常用它</td><td>[12][13]</td></tr>
+    <tr><td>70% 敌克松，兑1000~1500斤水</td><td>淋根淋土，苗床枯萎病也能治</td><td>[5]</td></tr>
+    <tr><td>50% 多菌灵，兑500~800斤水</td><td>治病灌根 / 兑500斤水移栽后每30~40天防一次</td><td>[5][12]</td></tr>
+    <tr><td>烂根病得重</td><td>6.25% 精甲·咯菌腈，兑1500斤水</td><td>金贵树、重症加强灌</td><td>[12]</td></tr>
+    <tr><td>又湿又臭的烂根</td><td>甲霜·恶霉灵 / 精甲·嘧菌酯（按瓶上写）</td><td>湿腐型烂根快速压住</td><td>[12]</td></tr>
+    <tr><td>病窝消毒</td><td>生石灰，一坑撒1~2斤</td><td>死树挖走后撒上、翻起来晒，歇半年再补苗</td><td>[5]</td></tr>
+    <tr><td>土里请回好菌</td><td>枯草芽孢杆菌 / 木霉菌剂</td><td>和杀菌药错开7天以上</td><td>[5][12]</td></tr>
+    <tr><td>烂根·好菌治法</td><td>哈茨木霉＋枯草芽孢杆菌，1斤兑300~500斤水灌根</td><td>病轻时：5~7天一次×2次；打完药等够7天再接上；现配现用、傍晚浇透</td><td>[20][21][23]</td></tr>
+    <tr><td>幼苗枯萎病</td><td>70% 敌克松兑1000~1500斤水 / 50% 多菌灵兑800斤水</td><td>淋土2~3次，隔7~10天</td><td>[5]</td></tr>
+    <tr><td>炭疽病</td><td>80% 炭疽福美兑600~700斤水 / 75% 百菌清兑400~600斤水</td><td>刚发病就喷，连打2~3次</td><td>[5]</td></tr>
+    <tr><td>天牛（虫洞）</td><td>80% 敌敌畏，兑800~1000斤水</td><td>打进洞里、黄泥封口；配合捉虫、点灯</td><td>[5]</td></tr>
+    <tr><td>卷叶虫</td><td>25% 杀虫脒兑500斤水 / 80% 敌敌畏兑600~1000斤水</td><td>还没卷叶或刚出小虫时，5~7天一次×2~3次</td><td>[5]</td></tr>
+    <tr><td>金龟子</td><td>80% 敌敌畏，兑1000斤水</td><td>人工捉＋喷药，点灯诱</td><td>[5]</td></tr>
   </table>
-  <div class="note"><span class="h">⚠ 免责与安全</span>本表为公开资料汇编，倍数与用法以所购产品标签及当地植保/林业部门指导为准；有机磷类（敌敌畏等）高温时段慎用、注意人畜安全；采收前遵守安全间隔期。</div>
+  <div class="note"><span class="h">⚠ 安全提醒</span>这张表是照公开资料整理的，兑水多少、隔多久打，<b>最后都按你买的药瓶子上写的来</b>，拿不准就问农资店和当地农技站；敌敌畏大热天中午别打，收香前按规定停药。</div>
+
+  <h3>名词小词典（看不懂的词，翻这里）</h3>
+  <table>
+    <tr><th style="width:130px">词</th><th>大白话意思</th></tr>
+    <tr><td><b>兑水倍数</b></td><td>药和水的比例。「800倍」就是1份药配800份水——比如1两药（50克），兑80斤水。瓶子上写多少按多少。</td></tr>
+    <tr><td><b>灌根</b></td><td>把药水浇到树根周围的土里，不是喷叶子。</td></tr>
+    <tr><td><b>树蔸子（根颈）</b></td><td>根和树干交界的那一小段，土面上下各几公分。烂根病最先从这里看出来。</td></tr>
+    <tr><td><b>滴水的圈（滴水线）</b></td><td>树枝头滴下雨水的那个圈。根喝水的毛根最多长在这圈上——灌药、施肥都对准它。</td></tr>
+    <tr><td><b>缓苗期</b></td><td>苗刚种下、扎根缓劲的头一个月：水要足、肥要禁、不能摇。</td></tr>
+    <tr><td><b>嫁接 / 接口</b></td><td>把奇楠好枝条接到普通沉香苗上。接口就是枝和苗接长的那道疤，<b>必须露在土面外</b>。</td></tr>
+    <tr><td><b>砧木</b></td><td>被接的那棵苗（普通沉香），负责往下扎根。</td></tr>
+    <tr><td><b>树心子（木质部）</b></td><td>树干里头硬的芯。切开根看它变没变褐，是分「真烂根」和「泡根」的关键。</td></tr>
+    <tr><td><b>土传病害</b></td><td>住在土里、从土里传开的病（烂根、枯萎、猝倒这些）。</td></tr>
+    <tr><td><b>沤熟（腐熟）</b></td><td>农家肥堆起来发酵到不烧根了才能用。生粪＝烧根＋带菌。</td></tr>
+    <tr><td><b>重茬</b></td><td>同一块地连着种同一种作物。奇楠园里最像重茬的，就是「补苗的那个坑」。</td></tr>
+    <tr><td><b>好菌（生物菌剂）</b></td><td>装着活的有益菌的药/肥（枯草芽孢杆菌、木霉菌）。要现配现用，和杀菌药错开7天以上。</td></tr>
+    <tr><td><b>底肥 / 追肥</b></td><td>底肥＝种之前垫在坑里的肥；追肥＝种活以后陆续补的肥。</td></tr>
+    <tr><td><b>结香 / 造香</b></td><td>树受了伤往外冒油结出的香。人工打孔让树结香，就叫造香。</td></tr>
+    <tr><td><b>起垄</b></td><td>把土堆成一条条高出的土垄，树种垄上、水走沟里。</td></tr>
+  </table>
 
   <h3 id="ref">参考资料</h3>
   <ol style="font-size:13.5px">
