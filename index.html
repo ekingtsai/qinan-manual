@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>奇楠沉香种植手册 · 海口版</title>
+<style>
+:root{
+  --paper:#f7f6f1; --card:#ffffff; --ink:#22211e; --ink2:#52514e; --muted:#898781;
+  --line:#e3e1d8; --green:#2d6a4f; --green-bg:#e8f1ea; --green-line:#bcd6c6;
+  --brown:#8a5a33; --red:#c0392b; --red-bg:#fdeeea; --amber-bg:#fdf6e3; --amber:#b07d10;
+  --blue:#2a78d6; --orange:#eb6834; --chart-surface:#fcfcfb;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;font-size:15.5px}
+/* ---------- 顶栏 ---------- */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(247,246,241,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:10px 22px}
+.topbar .t{font-weight:700;font-size:16px}
+.topbar .sub{color:var(--muted);font-size:12.5px}
+.topbar .sp{flex:1}
+.btn-emg{background:var(--red);color:#fff;border:none;border-radius:8px;padding:8px 16px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn-emg:hover{background:#a93226}
+.btn-plain{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:13.5px;color:var(--ink2);cursor:pointer}
+/* ---------- 布局 ---------- */
+.layout{display:flex;max-width:1240px;margin:0 auto;gap:26px;padding:26px 22px 80px}
+nav#side{width:198px;flex:0 0 198px;position:sticky;top:64px;align-self:flex-start;max-height:calc(100vh - 84px);overflow:auto}
+nav#side a{display:block;padding:7px 12px;border-radius:8px;color:var(--ink2);text-decoration:none;font-size:13.5px;margin-bottom:2px;border-left:3px solid transparent}
+nav#side a:hover{background:#efede5;color:var(--ink)}
+nav#side a.on{background:var(--green-bg);color:var(--green);font-weight:600;border-left-color:var(--green)}
+nav#side .grp{font-size:11px;color:var(--muted);letter-spacing:.12em;margin:14px 0 4px 12px}
+main{flex:1;min-width:0}
+/* ---------- 章节 ---------- */
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px 34px;margin-bottom:26px;scroll-margin-top:76px}
+h1{font-size:27px;margin-bottom:4px}
+h2{font-size:21px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--green-bg);color:var(--green);display:flex;align-items:center;gap:8px}
+h2 .no{font-size:12px;background:var(--green);color:#fff;border-radius:6px;padding:2px 8px;letter-spacing:.05em}
+h3{font-size:16.5px;margin:26px 0 10px;color:var(--ink);display:flex;align-items:center;gap:8px}
+h3::before{content:"";width:6px;height:6px;border-radius:2px;background:var(--green);display:inline-block}
+p{margin:8px 0;color:var(--ink2)}
+p b,li b{color:var(--ink)}
+ul,ol{padding-left:22px;color:var(--ink2)}
+li{margin:5px 0}
+a{color:var(--blue)}
+sup a{font-size:11px;text-decoration:none}
+/* ---------- 组件 ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--green-bg);color:var(--green);border:1px solid var(--green-line);border-radius:999px;padding:3px 13px;font-size:12.5px;font-weight:600}
+.chip.warn{background:var(--red-bg);color:var(--red);border-color:#f0c9c2}
+.chip.amber{background:var(--amber-bg);color:var(--amber);border-color:#ecd9a0}
+.note{background:var(--amber-bg);border:1px solid #ecd9a0;border-radius:10px;padding:12px 16px;margin:14px 0;font-size:14px;color:#6b5514}
+.note.red{background:var(--red-bg);border-color:#f0c9c2;color:#7c2d22}
+.note.green{background:var(--green-bg);border-color:var(--green-line);color:var(--green)}
+.note .h{font-weight:700;display:block;margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.8px}
+th{background:#f4f2ea;text-align:left;padding:9px 12px;border-bottom:2px solid var(--line);font-size:13px;color:var(--ink)}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+tr:hover td{background:#faf9f4}
+td b{color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:980px){.grid2,.grid3{grid-template-columns:1fr}}
+.card{background:#fbfaf6;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card .h{font-weight:700;margin-bottom:6px;color:var(--ink)}
+.card ul{font-size:13.5px}
+.fig{margin:18px 0}
+.fig .cap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:6px}
+svg text{font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
+/* ---------- SOP ---------- */
+.sop{counter-reset:step;margin:16px 0}
+.sop .st{display:flex;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.sop .st::before{counter-increment:step;content:counter(step);flex:0 0 30px;height:30px;background:var(--green);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.sop .st.hot::before{background:var(--red)}
+.sop .st .tt{font-weight:700;margin-bottom:3px}
+.sop .st .bd{font-size:14px;color:var(--ink2)}
+/* ---------- 照片 ---------- */
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:14px;margin:16px 0}
+figure.ph{margin:0}
+figure.ph img{width:100%;height:165px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
+figure.ph figcaption{font-size:12px;color:var(--muted);margin-top:5px;line-height:1.5}
+figure.ph .slot{display:none;height:165px;border:2px dashed #cfc9b8;border-radius:10px;background:#faf8f1;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;color:var(--muted);font-size:12.5px;gap:4px}
+figure.ph .slot .big{font-size:26px}
+figure.ph.missing img{display:none}
+figure.ph.missing .slot{display:flex}
+/* ---------- 图表 ---------- */
+.chartbox{background:var(--chart-surface);border:1px solid var(--line);border-radius:12px;padding:18px 14px 8px;margin:16px 0}
+#tip{position:fixed;pointer-events:none;background:#22211e;color:#fff;border-radius:7px;padding:6px 11px;font-size:12.5px;display:none;z-index:99;line-height:1.5}
+/* ---------- 日历 ---------- */
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:14px}
+.mon{border:1px solid var(--line);border-radius:11px;padding:14px 16px;background:#fff}
+.mon .mh{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.mon .mh .m{font-size:19px;font-weight:800;color:var(--green)}
+.mon .mh .w{font-size:11.5px;color:#fff;border-radius:5px;padding:1px 8px}
+.mon .w.rain{background:#3987e5}.mon .w.dry{background:#b07d10}.mon .w.wind{background:var(--red)}.mon .w.cool{background:#4a7d9e}
+.mon ul{font-size:13px;padding-left:18px;margin-top:4px}
+.mon .risk{font-size:12.3px;color:var(--red);margin-top:7px;border-top:1px dashed var(--line);padding-top:6px}
+/* ---------- 打印 ---------- */
+@media print{
+  body{background:#fff;font-size:12px}
+  .topbar,nav#side,.btn-plain,#tip{display:none!important}
+  .layout{display:block;padding:0;max-width:none}
+  main{width:100%}
+  section{border:none;box-shadow:none;page-break-before:always;padding:10px 4px}
+  section:first-of-type{page-break-before:avoid}
+  .sop .st{page-break-inside:avoid}
+  figure.ph .slot{display:flex!important}
+  figure.ph img{display:none!important}
+  a{color:inherit;text-decoration:none}
+}
+@media(max-width:860px){
+  nav#side{display:none}
+  section{padding:20px 18px}
+  .topbar .sub{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <span class="t">🌳 奇楠沉香种植手册</span><span class="sub">海口版 · 全周期管理 + 根腐病防治</span>
+  <span class="sp"></span>
+  <button class="btn-plain" onclick="window.print()">🖨 打印 / 存PDF</button>
+  <a class="btn-emg" href="#sop">🔴 根腐病急救</a>
+</header>
+
+<div class="layout">
+<nav id="side">
+  <div class="grp">快速入口</div>
+  <a href="#sop" style="color:var(--red);font-weight:700">🔴 根腐病急救 SOP</a>
+  <div class="grp">正文章节</div>
+  <a href="#ch1">1 认识奇楠沉香</a>
+  <a href="#ch2">2 海口基地条件</a>
+  <a href="#ch3">3 园地建立与定植</a>
+  <a href="#ch4">4 幼树期管理</a>
+  <a href="#ch5">5 病虫害防治</a>
+  <a href="#ch6">6 台风与雨季管理</a>
+  <a href="#ch7">7 结香管理</a>
+  <a href="#ch8">8 农事日历（12月）</a>
+  <a href="#ch9">9 附录：用药速查与来源</a>
+</nav>
+
+<main>
+
+<!-- ============ 封面导读 ============ -->
+<section id="ch0">
+  <h1>奇楠沉香种植手册 · 海口版</h1>
+  <p style="margin-top:2px">基于海南海口基地的气候、土壤与台风条件编制 · 覆盖建园 → 幼树 → 病虫害 → 结香全周期</p>
+  <div class="chips">
+    <span class="chip">热带季风气候 · 年均温 ~24.5℃</span>
+    <span class="chip">年降雨 1650–1800mm · 雨季5–10月</span>
+    <span class="chip">砖红壤 · 偏黏重 · 微酸性</span>
+    <span class="chip warn">台风走廊 · 年均约4次影响</span>
+    <span class="chip warn">根腐病高风险窗口：雨季+台风涝渍</span>
+  </div>
+  <div class="note red" id="sop-preview">
+    <span class="h">🔴 现在正发生根腐病？</span>
+    直接点右上角「根腐病急救」跳到第5章 SOP：先排水晾根 → 剪腐根减枝叶 → 敌克松/多菌灵/恶霉灵灌根（7–10天一次×2–3次）。动手前先按第5章「三步鉴别法」确认病型——镰刀菌根腐、积水沤根、白绢病三者的处置完全不同。
+  </div>
+  <h3>手册怎么用</h3>
+  <ul>
+    <li><b>急救导向</b>：病了先查第5章（症状对比图 → 三步鉴别 → 分树龄 SOP → 用药速查表）；</li>
+    <li><b>预防导向</b>：第2章把海口的每个气候风险映射到对策；第8章按月提醒农事；</li>
+    <li><b>参考图</b>：目录 <code>Desktop/qinan_photos/</code> 中 01–07 为公开授权参考图，随手册一起保管、一起移动。</li>
+  </ul>
+  <p style="font-size:12.5px;color:var(--muted)">编制日期 2026-12-01 · 内容基于公开权威资料整理（见第9章来源），用药请以产品标签和当地植保部门意见为准。</p>
+</section>
+
+<!-- ============ 1 认识奇楠 ============ -->
+<section id="ch1">
+  <h2><span class="no">第 1 章</span>认识奇楠沉香</h2>
+  <h3>奇楠是什么：沉香中的顶级品系</h3>
+  <p>奇楠（伽楠）是沉香中结香快、含油高、香韵顶级的特异种质的统称，生产上以<b>嫁接繁育</b>为主——取奇楠优树枝条作接穗，嫁接在普通白木香（土沉香，<i>Aquilaria sinensis</i>，海南本土树种）砧木上。这项2013年起源于广东电白的嫁接技术，把原本需数十年至上百年才能自然结香的沉香，缩短为<b>「3年结香、5年结油」</b><sup><a href="#ref">[1][2]</a></sup>。海南（如屯昌基地）的实践表明，奇楠在琼岛具有<b>结香早、结香快、品质好、产量高</b>的优势<sup><a href="#ref">[3]</a></sup>。</p>
+  <table>
+    <tr><th>对比项</th><th>奇楠（嫁接苗）</th><th>普通白木香</th></tr>
+    <tr><td><b>首次结香</b></td><td>种后 3–5 年，普通电钻打孔即可结香<sup><a href="#ref">[1]</a></sup></td><td>一般 7–12 年，需 10 年以上或径 20cm 以上造香<sup><a href="#ref">[2][4]</a></sup></td></tr>
+    <tr><td><b>成香周期</b></td><td>打孔后 2–3 年形成较高质量沉香<sup><a href="#ref">[1]</a></sup></td><td>结香慢，自然结香需数十年</td></tr>
+    <tr><td><b>价值</b></td><td>顶级奇楠香料价格远高于普通沉香</td><td>常规药用/香用沉香</td></tr>
+    <tr><td><b>管理要求</b></td><td><b>更精细</b>：嫁接口保护、忌肥害烧根、忌积水</td><td>粗生耐管，乡土树种适应性强</td></tr>
+  </table>
+
+  <h3>生长周期时间轴</h3>
+  <div class="fig">
+  <svg viewBox="0 0 880 150" role="img" aria-label="奇楠生长周期时间轴">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2d6a4f"/></marker></defs>
+    <line x1="30" y1="80" x2="850" y2="80" stroke="#2d6a4f" stroke-width="3" marker-end="url(#ar)"/>
+    <g font-size="12.5" fill="#52514e" text-anchor="middle">
+      <g><circle cx="60" cy="80" r="8" fill="#2d6a4f"/><text x="60" y="55" font-weight="700" fill="#22211e">定植</text><text x="60" y="106">3–5月春植</text></g>
+      <g><circle cx="200" cy="80" r="8" fill="#8a5a33"/><text x="200" y="55" font-weight="700" fill="#22211e">缓苗 0–1月</text><text x="200" y="106">连续浇水·严禁施肥</text></g>
+      <g><circle cx="355" cy="80" r="8" fill="#2d6a4f"/><text x="355" y="55" font-weight="700" fill="#22211e">1–2年 幼树</text><text x="355" y="106">遮阴·薄肥·促干</text></g>
+      <g><circle cx="510" cy="80" r="8" fill="#2d6a4f"/><text x="510" y="55" font-weight="700" fill="#22211e">3–5年 速生</text><text x="510" y="106">修剪打顶·胸径可达10cm+</text></g>
+      <g><circle cx="665" cy="80" r="8" fill="#b07d10"/><text x="665" y="55" font-weight="700" fill="#22211e">5–6年 首次造香</text><text x="665" y="106">提前1年停肥→打孔</text></g>
+      <g><circle cx="812" cy="80" r="8" fill="#c0392b"/><text x="812" y="55" font-weight="700" fill="#22211e">7年+ 采收</text><text x="812" y="106">循环结香·逐年回报</text></g>
+    </g>
+  </svg>
+  <div class="cap">图 1-1 · 奇楠全周期：从定植到首次采香约 6–8 年，此后可循环结香</div>
+  </div>
+
+  <h3>典型形态参考（白木香 = 奇楠的砧木与同种近缘）</h3>
+  <div class="photos">
+    <figure class="ph"><img src="qinan_photos/01_沉香树形_成树全景.jpg" onerror="this.closest('figure').classList.add('missing')"><div class="slot"><span class="big">🌳</span>参考图缺失<br>01_沉香树形_成树全景.jpg</div><figcaption>01 · 土沉香成树全景（香港嘉道理农场）</figcaption></figure>
+    <figure class="ph"><img src="qinan_photos/02_沉香树形_单株.jpg" onerror="this.closest('figure').classList.add('missing')"><div class="slot"><span class="big">🌳</span>参考图缺失<br>02_沉香树形_单株.jpg</div><figcaption>02 · 单株树形（树冠圆整、枝叶层叠）</figcaption></figure>
+    <figure class="ph"><img src="qinan_photos/03_沉香枝叶.jpg" onerror="this.closest('figure').classList.add('missing')"><div class="slot"><span class="big">🌿</span>参考图缺失<br>03_沉香枝叶.jpg</div><figcaption>03 · 枝叶形态（互生、叶面光亮）</figcaption></figure>
+    <figure class="ph"><img src="qinan_photos/04_沉香树皮.jpg" onerror="this.closest('figure').classList.add('missing')"><div class="slot"><span class="big">🪵</span>参考图缺失<br>04_沉香树皮.jpg</div><figcaption>04 · 树皮（灰褐色，成年树有纵裂纹）</figcaption></figure>
+    <figure class="ph"><img src="qinan_photos/05_沉香叶片.jpg" onerror="this.closest('figure').classList.add('missing')"><div class="slot"><span class="big">🍃</span>参考图缺失<br>05_沉香叶片.jpg</div><figcaption>05 · 叶片（卵状椭圆形，网脉明显）</figcaption></figure>
+    <figure class="ph"><img src="qinan_photos/06_沉香果实.jpg" onerror="this.closest('figure').classList.add('missing')"><div class="slot"><span class="big">🌰</span>参考图缺失<br>06_沉香果实.jpg</div><figcaption>06 · 蒴果（8–9月成熟，种子即采即播）</figcaption></figure>
+    <figure class="ph"><img src="qinan_photos/07_近缘种_马来沉香.jpg" onerror="this.closest('figure').classList.add('missing')"><div class="slot"><span class="big">🌳</span>参考图缺失<br>07_近缘种_马来沉香.jpg</div><figcaption>07 · 近缘种马来沉香（对比参考）</figcaption></figure>
+  </div>
+  <p style="font-size:12.5px;color:var(--muted)">参考图摄于香港公园、嘉道理农场等地，来自 Wikimedia Commons（CC 授权），展示白木香典型形态；奇楠与白木香同种，营养体形态相近。幼树识别以嫁接口和品种标签为准，购苗务必索取品种与砧木信息。</p>
+
+  <div class="note"><span class="h">📌 购苗提醒</span>奇楠苗市场品系混杂，务必从正规种苗基地购嫁接苗，认准<b>嫁接口愈合良好、根系发达、无病斑</b>的壮苗（苗高30cm以上可定植<sup><a href="#ref">[5]</a></sup>）。带病苗是根腐病的最早入口之一。</div>
+</section>
+
+<!-- ============ 2 海口条件 ============ -->
+<section id="ch2">
+  <h2><span class="no">第 2 章</span>海口基地条件分析</h2>
+  <h3>气候与土壤底盘</h3>
+  <ul>
+    <li><b>气温</b>：热带季风气候，年均温约 24.5℃，全年适宜生长（沉香适生年均温19–25℃<sup><a href="#ref">[5]</a></sup>）；最冷1月均温约18℃，偶发寒潮需护幼苗。</li>
+    <li><b>降雨</b>：年降雨约 1650–1800mm，<b>雨季5–10月占全年约八成</b>，9月为降雨峰值月<sup><a href="#ref">[6]</a></sup>。</li>
+    <li><b>台风</b>：5–10月为台风季，<b>8–9月最集中</b>，海南岛素有「台风走廊」之称，年均有约4次台风影响<sup><a href="#ref">[6]</a></sup>。</li>
+    <li><b>土壤</b>：北部地带性土壤为<b>砖红壤</b>，南部中部偏黏重，偏酸性（pH 约4.5–6）<sup><a href="#ref">[7]</a></sup>；沉香喜土层深厚、疏松的砖红壤（pH 5.5–6.5 最佳<sup><a href="#ref">[8]</a></sup>），黏重地块必须先改良排水。</li>
+  </ul>
+
+  <div class="chartbox">
+  <svg id="climate" viewBox="0 0 860 412" role="img" aria-label="海口月度降雨与气温图：两幅面板">
+    <!-- 面板1：降雨柱 -->
+    <text x="60" y="20" font-size="13" font-weight="700" fill="#0b0b0b">月均降雨量（mm）</text>
+    <rect x="316.7" y="28" width="385" height="172" fill="#2a78d6" opacity="0.05"/>
+    <text x="324" y="45" font-size="11" fill="#52514e">雨季 5–10月</text>
+    <g stroke="#e1e0d9" stroke-width="1">
+      <line x1="58" y1="200" x2="832" y2="200"/><line x1="58" y1="134.6" x2="832" y2="134.6"/><line x1="58" y1="69.2" x2="832" y2="69.2"/>
+    </g>
+    <g font-size="11" fill="#898781" text-anchor="end">
+      <text x="52" y="204">0</text><text x="52" y="138.6">100</text><text x="52" y="73.2">200</text>
+    </g>
+    <g fill="#2a78d6" class="bars">
+      <path d="M81.1,200 L81.1,191.6 Q81.1,187.6 85.1,187.6 L99.1,187.6 Q103.1,187.6 103.1,191.6 L103.1,200 Z" data-tip="1月 · 19mm"/>
+      <path d="M145.3,200 L145.3,183.7 Q145.3,179.7 149.3,179.7 L163.3,179.7 Q167.3,179.7 167.3,183.7 L167.3,200 Z" data-tip="2月 · 31mm"/>
+      <path d="M209.5,200 L209.5,170 Q209.5,166 213.5,166 L227.5,166 Q231.5,166 231.5,170 L231.5,200 Z" data-tip="3月 · 52mm"/>
+      <path d="M273.7,200 L273.7,143.9 Q273.7,139.9 277.7,139.9 L291.7,139.9 Q295.7,139.9 295.7,143.9 L295.7,200 Z" data-tip="4月 · 92mm"/>
+      <path d="M337.8,200 L337.8,95.5 Q337.8,91.5 341.8,91.5 L355.8,91.5 Q359.8,91.5 359.8,95.5 L359.8,200 Z" data-tip="5月 · 166mm"/>
+      <path d="M402,200 L402,64.7 Q402,60.7 406,60.7 L420,60.7 Q424,60.7 424,64.7 L424,200 Z" data-tip="6月 · 213mm"/>
+      <path d="M466.2,200 L466.2,47.1 Q466.2,43.1 470.2,43.1 L484.2,43.1 Q488.2,43.1 488.2,47.1 L488.2,200 Z" data-tip="7月 · 240mm"/>
+      <path d="M530.3,200 L530.3,37.9 Q530.3,33.9 534.3,33.9 L548.3,33.9 Q552.3,33.9 552.3,37.9 L552.3,200 Z" data-tip="8月 · 254mm"/>
+      <path d="M594.5,200 L594.5,49.7 Q594.5,45.7 598.5,45.7 L612.5,45.7 Q616.5,45.7 616.5,49.7 L616.5,200 Z" data-tip="9月 · 236mm"/>
+      <path d="M658.7,200 L658.7,91.5 Q658.7,87.5 662.7,87.5 L676.7,87.5 Q680.7,87.5 680.7,91.5 L680.7,200 Z" data-tip="10月 · 172mm"/>
+      <path d="M722.8,200 L722.8,155 Q722.8,151 726.8,151 L740.8,151 Q744.8,151 744.8,155 L744.8,200 Z" data-tip="11月 · 75mm"/>
+      <path d="M787,200 L787,186.6 Q787,182.6 791,182.6 L805,182.6 Q809,182.6 809,186.6 L809,200 Z" data-tip="12月 · 27mm"/>
+    </g>
+    <text x="541.3" y="27" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" paint-order="stroke" stroke="#fcfcfb" stroke-width="3">峰值 8月 254</text>
+    <text x="92.1" y="181" font-size="11.5" fill="#52514e" text-anchor="middle" paint-order="stroke" stroke="#fcfcfb" stroke-width="3">1月 19</text>
+
+    <!-- 面板2：气温线 -->
+    <text x="60" y="242" font-size="13" font-weight="700" fill="#0b0b0b">月平均气温（℃）</text>
+    <g stroke="#e1e0d9" stroke-width="1">
+      <line x1="58" y1="380" x2="832" y2="380"/><line x1="58" y1="305.7" x2="832" y2="305.7"/><line x1="58" y1="250" x2="832" y2="250"/>
+    </g>
+    <g font-size="11" fill="#898781" text-anchor="end">
+      <text x="52" y="384">16</text><text x="52" y="309.7">22</text><text x="52" y="254">28</text>
+    </g>
+    <polyline points="92.1,362.4 156.3,354.9 220.5,328.9 284.7,298.3 348.8,275.1 413,264.9 477.2,263 541.3,267.6 605.5,275.1 669.7,291.8 733.8,315 798,346.6" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#eb6834" stroke="#fcfcfb" stroke-width="2">
+      <circle cx="92.1" cy="362.4" r="4.5" data-tip="1月 · 17.9℃"/><circle cx="156.3" cy="354.9" r="4.5" data-tip="2月 · 18.7℃"/><circle cx="220.5" cy="328.9" r="4.5" data-tip="3月 · 21.5℃"/><circle cx="284.7" cy="298.3" r="4.5" data-tip="4月 · 24.8℃"/><circle cx="348.8" cy="275.1" r="4.5" data-tip="5月 · 27.3℃"/><circle cx="413" cy="264.9" r="4.5" data-tip="6月 · 28.4℃"/><circle cx="477.2" cy="263" r="4.5" data-tip="7月 · 28.6℃"/><circle cx="541.3" cy="267.6" r="4.5" data-tip="8月 · 28.1℃"/><circle cx="605.5" cy="275.1" r="4.5" data-tip="9月 · 27.3℃"/><circle cx="669.7" cy="291.8" r="4.5" data-tip="10月 · 25.5℃"/><circle cx="733.8" cy="315" r="4.5" data-tip="11月 · 23.0℃"/><circle cx="798" cy="346.6" r="4.5" data-tip="12月 · 19.6℃"/>
+    </g>
+    <text x="477.2" y="252" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" paint-order="stroke" stroke="#fcfcfb" stroke-width="3">最热 7月 28.6</text>
+    <text x="100" y="352" font-size="11.5" fill="#52514e" paint-order="stroke" stroke="#fcfcfb" stroke-width="3">最冷 17.9</text>
+
+    <g font-size="11" fill="#898781" text-anchor="middle">
+      <text x="92.1" y="400">1月</text><text x="156.3" y="400">2月</text><text x="220.5" y="400">3月</text><text x="284.7" y="400">4月</text><text x="348.8" y="400">5月</text><text x="413" y="400">6月</text><text x="477.2" y="400">7月</text><text x="541.3" y="400">8月</text><text x="605.5" y="400">9月</text><text x="669.7" y="400">10月</text><text x="733.8" y="400">11月</text><text x="798" y="400">12月</text>
+    </g>
+  </svg>
+  <div class="fig"><div class="cap">图 2-1 · 海口月度降雨（柱）与气温（线）多年均值（约值，各来源1380–1820mm不等<sup><a href="#ref">[6]</a></sup>）。雨季5–10月约占全年81%降雨。悬停查看数值。</div></div>
+  </div>
+
+  <h3>风险 → 对策映射（本手册的主线）</h3>
+  <table>
+    <tr><th>海口条件</th><th>对奇楠的影响</th><th>手册对策（章节）</th></tr>
+    <tr><td><b>雨季降雨占八成</b></td><td>积水 → 根系缺氧 → <b>根腐病第一诱因</b></td><td>起垄+三级排水沟（第3章）；雨季巡查（第5/6章）；预防性灌根（第5章）</td></tr>
+    <tr><td><b>台风 8–9 月集中</b></td><td>倒伏、断枝、伤口入菌、风后涝渍爆发根腐</td><td>防风加固+灾后48小时SOP（第6章）</td></tr>
+    <tr><td><b>砖红壤偏黏重</b></td><td>排水慢、易板结、透气差</td><td>掺砂+有机质改良、深翻晒土、高垄（第3章）</td></tr>
+    <tr><td><b>夏季高温暴晒</b></td><td>1–3个月幼苗日灼、缓苗期死亡率高</td><td>遮阳网、早晚浇水（第3/4章）</td></tr>
+    <tr><td><b>冬季偶寒潮</b></td><td>幼苗冷风袭击死苗</td><td>覆盖、风障、保鲜膜罩苗（第4/8章）</td></tr>
+    <tr><td><b>高温高湿并存</b></td><td>炭疽病、卷叶虫等病虫害活跃</td><td>第5章综合防治</td></tr>
+  </table>
+</section>
+
+<!-- ============ 3 园地建立 ============ -->
+<section id="ch3">
+  <h2><span class="no">第 3 章</span>园地建立与定植</h2>
+  <h3>选址五条硬标准</h3>
+  <ol>
+    <li><b>地势较高、排水通畅</b>——忌低洼积水地（根腐病源头）；缓坡地最优，平地必须起垄；</li>
+    <li><b>背风或有天然屏障</b>——避开台风频发路径的迎风面，选背风坡向<sup><a href="#ref">[8]</a></sup>，无屏障则营造防护林带；</li>
+    <li><b>土层深厚疏松</b>——砖红壤/山地黄壤，pH 5.5–6.5，黏重地块掺砂+有机质改良后用<sup><a href="#ref">[5][8]</a></sup>；</li>
+    <li><b>有可靠水源</b>——旱季（11–4月）能灌溉，定植期连浇7天水；</li>
+    <li><b>交通与巡查方便</b>——病虫害早发现靠勤看。</li>
+  </ol>
+
+  <h3>起垄与三级排水系统（黏重土保命工程）</h3>
+  <div class="fig">
+  <svg viewBox="0 0 880 330" role="img" aria-label="起垄与排水沟剖面示意图">
+    <defs>
+      <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2a78d6"/></marker>
+      <marker id="arK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#52514e"/></marker>
+    </defs>
+    <rect x="0" y="205" width="880" height="125" fill="#cbb891"/>
+    <rect x="0" y="160" width="880" height="45" fill="#d9c9a8"/>
+    <path d="M60,160 L130,85 L330,85 L400,160 Z" fill="#cfa96f"/>
+    <path d="M480,160 L550,85 L750,85 L820,160 Z" fill="#cfa96f"/>
+    <path d="M400,160 L430,192 L510,192 L480,160 Z" fill="#b39a6b"/>
+    <rect x="430" y="192" width="80" height="18" fill="#9db9d8"/>
+    <path d="M820,160 L838,225 L872,225 L880,160 Z" fill="#b39a6b"/>
+    <rect x="838" y="225" width="34" height="30" fill="#9db9d8"/>
+    <!-- 垄上树 -->
+    <g stroke="#5b4632" stroke-width="5" stroke-linecap="round"><line x1="230" y1="85" x2="230" y2="45"/><line x1="650" y1="85" x2="650" y2="45"/></g>
+    <g fill="#3f7d4e"><ellipse cx="230" cy="38" rx="46" ry="26"/><ellipse cx="650" cy="38" rx="46" ry="26"/></g>
+    <!-- 水流箭头 -->
+    <g stroke="#2a78d6" stroke-width="2.5" fill="none">
+      <path d="M180,100 Q200,130 220,150" marker-end="url(#arB)"/>
+      <path d="M700,100 Q680,130 560,158" marker-end="url(#arB)"/>
+      <path d="M455,200 Q470,202 480,198" marker-end="url(#arB)"/>
+    </g>
+    <!-- 标注 -->
+    <g font-size="12.5" fill="#52514e">
+      <line x1="360" y1="85" x2="360" y2="160" stroke="#52514e" stroke-width="1.2" marker-start="url(#arK)" marker-end="url(#arK)"/>
+      <text x="368" y="118" font-weight="700" fill="#22211e">垄高 30–40cm</text>
+      <text x="368" y="134">黏土区取上限</text>
+      <line x1="470" y1="160" x2="470" y2="192" stroke="#52514e" stroke-width="1.2" marker-start="url(#arK)" marker-end="url(#arK)"/>
+      <text x="452" y="255" text-anchor="start">垄间浅沟 深≥30cm</text>
+      <line x1="855" y1="160" x2="855" y2="225" stroke="#52514e" stroke-width="1.2" marker-start="url(#arK)" marker-end="url(#arK)"/>
+      <text x="700" y="252">主排水沟 深50–60cm</text>
+      <text x="700" y="270">通向环园沟/校外</text>
+      <text x="120" y="250" fill="#2a78d6" font-weight="700">水往低处走：</text>
+      <text x="120" y="268" fill="#2a78d6">垄面 → 浅沟 → 主沟 → 环园沟</text>
+      <text x="120" y="292" fill="#8a5a33">黏重土加掺砂+腐熟有机质改良</text>
+      <text x="120" y="310" fill="#8a5a33">沟沟相通，雨后2小时内排干</text>
+      <text x="470" y="300" fill="#22211e" font-weight="700">垄面宽≥1m，一垄一行</text>
+    </g>
+  </svg>
+  <div class="cap">图 3-1 · 高垄 + 三级排水剖面示意（纵向夸张画法）。海口黏重土基地的根腐病防控，七成功劳在排水工程。</div>
+  </div>
+
+  <h3>种植密度</h3>
+  <div class="fig">
+  <svg viewBox="0 0 880 290" role="img" aria-label="种植密度布局示意图">
+    <defs><marker id="arK2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#52514e"/></marker></defs>
+    <rect x="50" y="40" width="690" height="210" fill="#f5f1e6" stroke="#c3c2b7" rx="6"/>
+    <g>
+      <g transform="translate(0,0)">
+        <g fill="#cfe3d0" stroke="#3f7d4e" stroke-width="1.5">
+          <circle cx="140" cy="90" r="17"/><circle cx="310" cy="90" r="17"/><circle cx="480" cy="90" r="17"/><circle cx="650" cy="90" r="17"/>
+          <circle cx="140" cy="200" r="17"/><circle cx="310" cy="200" r="17"/><circle cx="480" cy="200" r="17"/><circle cx="650" cy="200" r="17"/>
+        </g>
+        <g fill="#3f7d4e"><circle cx="140" cy="90" r="3"/><circle cx="310" cy="90" r="3"/><circle cx="480" cy="90" r="3"/><circle cx="650" cy="90" r="3"/><circle cx="140" cy="200" r="3"/><circle cx="310" cy="200" r="3"/><circle cx="480" cy="200" r="3"/><circle cx="650" cy="200" r="3"/></g>
+      </g>
+    </g>
+    <g stroke="#52514e" stroke-width="1.2">
+      <line x1="140" y1="60" x2="310" y2="60" marker-start="url(#arK2)" marker-end="url(#arK2)"/>
+      <line x1="535" y1="90" x2="535" y2="200" marker-start="url(#arK2)" marker-end="url(#arK2)"/>
+    </g>
+    <g font-size="13" fill="#22211e" font-weight="700">
+      <text x="225" y="52" text-anchor="middle">株距 3 m</text>
+      <text x="553" y="150">行距 3 m</text>
+    </g>
+    <rect x="758" y="40" width="72" height="210" fill="none" stroke="#898781" stroke-dasharray="6 5" rx="6"/>
+    <text x="794" y="135" font-size="12.5" fill="#898781" text-anchor="middle" transform="rotate(90 794 135)">作业道</text>
+    <text x="50" y="285" font-size="13" fill="#52514e">推荐 3×3m ≈ <tspan font-weight="700" fill="#22211e">74 株/亩</tspan>；早期求产量可 2×3m ≈ 111 株/亩（后期间伐）；造香循环作业选 3×4m ≈ 55 株/亩</text>
+  </svg>
+  <div class="cap">图 3-2 · 种植密度布局（俯视）。奇楠需打孔、采香等精细作业，行间留作业道。</div>
+  </div>
+
+  <h3>定植 SOP（3–5月春植最佳<sup><a href="#ref">[8]</a></sup>）</h3>
+  <div class="sop">
+    <div class="st"><div><div class="tt">挖穴回土：50–60cm 见方</div><div class="bd">黏重土掺砂与腐熟有机质改良回土。<b>奇楠苗慎用底肥</b>：未腐熟肥/化肥贴根 = 烧根 = 根腐病入口。要用基肥也必须用<b>充分腐熟</b>有机肥 1–2kg/穴 + 钙镁磷肥或复合肥约 250g/穴，且与土拌匀、与根隔离<sup><a href="#ref">[9][10]</a></sup>；经验做法是「先净土定植、成活 20 天后再薄施」<sup><a href="#ref">[10]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">栽植深度：覆土与根颈平齐</div><div class="bd">不深栽（深栽焖根易烂），<b>嫁接口必须露出地面</b>；稀泥加细土栽植、踩实，勿伤根、成活前不摇动苗木<sup><a href="#ref">[10]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">定根水：浇多浇透，雨天也要浇</div><div class="bd">使土壤与根系融合；此后连续一周早晚浇水（避开中午），有雨水可减少频次<sup><a href="#ref">[10]</a></sup>。约 30 天缓苗期内精心呵护<sup><a href="#ref">[8]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">遮阴防晒</div><div class="bd">夏季定植先拉遮阳网，1 个月后再逐步撤除；1–3 个月苗尤其娇弱，可利用槟榔、果树等套种遮阴（沉香与槟榔、橄榄等混种无排挤<sup><a href="#ref">[5]</a></sup>）。</div></div></div>
+    <div class="st"><div><div class="tt">禁肥期</div><div class="bd">种下 <b>20 天内严禁任何施肥</b>；首次施肥也只可薄施复合肥，施在离树头 10cm 以外或滴水线下，防烧根<sup><a href="#ref">[10]</a></sup>。</div></div></div>
+  </div>
+</section>
+
+<!-- ============ 4 幼树管理 ============ -->
+<section id="ch4">
+  <h2><span class="no">第 4 章</span>幼树期管理（1–3 年）</h2>
+  <h3>水：旱灌涝排</h3>
+  <ul>
+    <li><b>旱季（11–4月）</b>：及时灌溉，幼树缺水直接停长；</li>
+    <li><b>雨季（5–10月）</b>：反向操作——<b>排涝优先</b>，每周巡沟一次，雨后 2 小时内垄面无积水；</li>
+    <li>浇水早晚进行，避开中午高温。</li>
+  </ul>
+  <h3>肥：薄肥勤施，忌生肥贴根</h3>
+  <table>
+    <tr><th>时期</th><th>方案</th><th>要点</th></tr>
+    <tr><td>种后 0–20 天</td><td><b>禁肥</b></td><td>缓苗期，施肥=烧根风险</td></tr>
+    <tr><td>首年</td><td>成活 20 天后薄施复合肥，之后每季一次</td><td>离树头 10cm 外或滴水线下；优选沉香专用有机菌肥（护根防病<sup><a href="#ref">[10]</a></sup>）</td></tr>
+    <tr><td>2–3 年</td><td>每年春梢萌动前施一次腐熟有机肥水；秋季追营养肥每株 0.2–0.3kg<sup><a href="#ref">[11]</a></sup></td><td>逐年增量；从未腐熟鸡粪/生粪是根腐大忌</td></tr>
+    <tr><td>造香前 1 年</td><td><b>停肥</b>（控长势促结香）</td><td>地方标准要求<sup><a href="#ref">[9]</a></sup></td></tr>
+  </table>
+  <h3>除草松土与修剪</h3>
+  <ul>
+    <li>每年松土除草 2 次：<b>伏旱前、秋末冬初</b>，健康杂草可翻埋入土作肥<sup><a href="#ref">[10]</a></sup>；<b>病株残枝残根严禁翻埋</b>，必须移出园外烧毁<sup><a href="#ref">[19]</a></sup>；近树蔸处浅松，勿伤根；</li>
+    <li>修剪下部枝、病弱枝、过密枝，促主干生长；5 年左右胸径 10–15cm 时适当截顶控高<sup><a href="#ref">[8]</a></sup>；</li>
+    <li>前 3 年可套种短周期药材/作物，立体增收兼遮阴保湿<sup><a href="#ref">[10]</a></sup>。</li>
+  </ul>
+  <div class="note"><span class="h">🧊 冬季防寒（海口也要做）</span>寒流来袭前，幼苗夜间用保鲜膜/遮阳网罩住、设风障防冷风直吹，白天揭开通风；1–3 个月小苗是冻害最敏感群体<sup><a href="#ref">[10]</a></sup>。</div>
+</section>
+
+<!-- ============ 5 病虫害（核心章） ============ -->
+<section id="ch5">
+  <h2><span class="no">第 5 章</span>病虫害防治（核心章）</h2>
+
+  <h3>根腐病专题 —— 症状识别</h3>
+  <p>根腐病是土传真菌病害（以<b>镰刀菌</b>为主，疫霉类也可引起类似症状），病菌在土壤中长期存活，经土壤、水流传播，从根部伤口侵入；<b>排水不良、积水、种植过密、未腐熟肥料烧根</b>是最常见诱因</p><sup><a href="#ref">[5][12]</a></sup>。海口的雨季+黏重土+台风涝渍，正是它的「组合拳」窗口。
+  <div class="fig">
+  <svg viewBox="0 0 880 300" role="img" aria-label="根腐病四级症状对比图">
+    <g font-size="12" fill="#52514e">
+      <!-- 健康 -->
+      <g transform="translate(8,0)">
+        <line x1="100" y1="95" x2="100" y2="140" stroke="#5b4632" stroke-width="7"/>
+        <g fill="#3f7d4e"><ellipse cx="100" cy="68" rx="52" ry="28"/><ellipse cx="66" cy="80" rx="30" ry="18"/><ellipse cx="134" cy="80" rx="30" ry="18"/></g>
+        <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
+        <g stroke="#efe6d5" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,205"/><path d="M100,170 L60,205"/><path d="M100,170 L140,205"/><path d="M100,195 L72,232"/><path d="M100,195 L128,232"/></g>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#2d6a4f" font-size="13">✓ 健康</text>
+        <text x="100" y="290" text-anchor="middle">根白色/浅黄 · 叶浓绿</text>
+      </g>
+      <!-- 初期 -->
+      <g transform="translate(224,0)">
+        <line x1="100" y1="95" x2="100" y2="140" stroke="#5b4632" stroke-width="7"/>
+        <g fill="#6f8a4a"><ellipse cx="100" cy="68" rx="52" ry="28"/><ellipse cx="66" cy="80" rx="30" ry="18"/><ellipse cx="134" cy="80" rx="30" ry="18"/></g>
+        <ellipse cx="120" cy="60" rx="16" ry="9" fill="#c9b458"/>
+        <path d="M150,55 q4,7 0,14 q-4,-7 0,-14" fill="#c9b458"/>
+        <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
+        <g stroke="#e0c9a8" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,205"/><path d="M100,170 L60,205"/><path d="M100,170 L140,205"/><path d="M100,195 L72,232"/><path d="M100,195 L128,232"/></g>
+        <g stroke="#a97b48" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,190 L65,222" opacity=".8"/><path d="M100,190 L135,222" opacity=".8"/></g>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#b07d10" font-size="13">Ⅰ 初期</text>
+        <text x="100" y="290" text-anchor="middle">下部叶黄化 · 中午萎蔫早晚恢复</text>
+      </g>
+      <!-- 中期 -->
+      <g transform="translate(440,0)">
+        <line x1="100" y1="95" x2="100" y2="140" stroke="#5b4632" stroke-width="7"/>
+        <g fill="#a58e4e"><ellipse cx="100" cy="68" rx="46" ry="25"/><ellipse cx="70" cy="82" rx="26" ry="15"/><ellipse cx="132" cy="82" rx="26" ry="15"/></g>
+        <g fill="#8a6a30"><ellipse cx="88" cy="60" rx="14" ry="8"/><ellipse cx="118" cy="76" rx="12" ry="7"/></g>
+        <path d="M55,60 q4,8 0,16 M148,70 q4,8 0,16 M40,85 q4,8 0,16" stroke="#a58e4e" stroke-width="2.5" fill="none"/>
+        <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
+        <g stroke="#b08550" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,200"/><path d="M100,168 L62,200"/><path d="M100,168 L138,200"/></g>
+        <g stroke="#5d3f22" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,200 L70,232"/><path d="M100,200 L130,232"/></g>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#d35400" font-size="13">Ⅱ 中期</text>
+        <text x="100" y="290" text-anchor="middle">持续萎蔫 · 根颈褐变 · 细根腐</text>
+      </g>
+      <!-- 晚期 -->
+      <g transform="translate(656,0)">
+        <line x1="100" y1="90" x2="100" y2="140" stroke="#4a3826" stroke-width="7"/>
+        <path d="M60,95 Q100,60 140,95" stroke="#7a5a34" stroke-width="4" fill="none"/>
+        <path d="M52,70 q4,8 0,16 M146,74 q4,8 0,16 M36,92 q4,8 0,16 M160,96 q4,8 0,16" stroke="#7a5a34" stroke-width="2.5" fill="none"/>
+        <rect x="18" y="140" width="164" height="108" rx="8" fill="#f3ede2" stroke="#d8d2c2"/>
+        <g stroke="#3d2a18" stroke-width="6" fill="none" stroke-linecap="round"><path d="M100,148 L100,185"/><path d="M100,168 L66,195"/><path d="M100,168 L134,195"/></g>
+        <g stroke="#241708" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="2 7"><path d="M100,195 L74,228"/><path d="M100,195 L126,228"/></g>
+        <text x="100" y="272" text-anchor="middle" font-weight="700" fill="#c0392b" font-size="13">Ⅲ 晚期</text>
+        <text x="100" y="290" text-anchor="middle">整株枯死 · 根颈木质部黑褐</text>
+      </g>
+    </g>
+  </svg>
+  <div class="cap">图 5-1 · 根腐病四级症状示意（上：树冠；下：根系剖面）。病害自下而上发展：先看叶黄萎，再扒土看根色。</div>
+  </div>
+
+  <h3>根腐类病害三步鉴别法（一看叶 · 二扒土 · 三切茎）</h3>
+  <table>
+    <tr><th>一看叶 / 二扒土 / 三切茎所见</th><th>判断</th><th>首要动作</th></tr>
+    <tr><td>下部叶先黄、整株萎蔫；根皮褐色腐烂、细根腐朽、皮层易剥离，<b>切开木质部变褐</b></td><td><b>镰刀菌根腐</b></td><td>立即执行下方急救 SOP</td></tr>
+    <tr><td>根发黑、土壤渍水、有沤臭味；但<b>木质部颜色正常</b></td><td>积水沤根（生理性）</td><td>排水晾根为主，勿急下药；晾 3 天仍褐腐再按根腐灌根</td></tr>
+    <tr><td>茎基见<b>白色绢丝或菜籽状小菌核</b></td><td>白绢病</td><td>重病株拔除烧毁；清病残体杂草；土壤五氯硝基苯/石灰处理</td></tr>
+    <tr><td>根系正常，仅叶面褐色斑点/轮纹状病斑</td><td>炭疽病</td><td>见下「其他病害」表</td></tr>
+  </table>
+
+  <h3 id="sop">🔴 根腐病急救 SOP（分层执行）</h3>
+  <p>下面五步对<b>苗床幼苗、幼树、成树</b>通用，药液量与剪枝强度按树龄分档。发病中后期务必先扒土晾根、剪除腐烂根再灌药，否则药液到不了病部<sup><a href="#ref">[12]</a></sup>。</p>
+  <div class="sop">
+    <div class="st hot"><div><div class="tt">Step 1 · 隔离排水（当天）</div><div class="bd">立即停止浇水；清通病株周边沟渠，排干积水；扒开根颈土层<b>晾根 2–3 天</b>（晴天进行，烈日用遮阳网挡晒）。病区插牌隔离，雨天不进园踩踏，工具专人专用。</div></div></div>
+    <div class="st hot"><div><div class="tt">Step 2 · 修剪减耗（当天）</div><div class="bd">疏除 <b>1/3–1/2 枝叶</b>减少蒸腾失水（成树重剪、幼苗轻剪），剪口平滑；已枯死大枝从基部锯除。病残枝叶全部移出园外烧毁，不作堆肥。</div></div></div>
+    <div class="st"><div><div class="tt">Step 3 · 剪腐根 + 药剂灌根（晾根后）</div><div class="bd">
+      剪除发黑腐烂的病根。灌根方案（任选其一，<b>轮换使用</b>防抗性）：首选 <b>30% 恶霉灵 800–1000 倍</b>（内吸性强、土传病害主流药剂<sup><a href="#ref">[12][13]</a></sup>）；或 <b>70% 敌克松 1000–1500 倍</b> / <b>50% 多菌灵 WP 500–800 倍</b><sup><a href="#ref">[5]</a></sup>；重症或贵重树加强：<b>6.25% 精甲·咯菌腈 1500 倍</b>；恶臭湿腐疑似疫霉类时改用<b>甲霜·恶霉灵 / 精甲·嘧菌酯</b>类<sup><a href="#ref">[12]</a></sup>。<br>
+      <b>每株灌药液量</b>：苗床幼苗 0.5–1kg ｜ 幼树 5–10kg ｜ 成树 15–20kg，沿树冠滴水线环形沟内缓缓浇入（见图 5-2）。<b>7–10 天一次，连灌 2–3 次</b>；灌后几天内避免大量浇水稀释药液<sup><a href="#ref">[12]</a></sup>。</div></div></div>
+    <div class="st"><div><div class="tt">Step 4 · 病死株处理与病土消毒</div><div class="bd">无法救治的枯死株：<b>整株挖除、运出园外烧毁</b>（勿留残根）；病穴撒<b>生石灰 0.5–1kg</b> 翻晒，闲置半年后补植<sup><a href="#ref">[5]</a></sup>。修剪/挖除工具用 75% 酒精或火焰消毒，防止带菌传病。</div></div></div>
+    <div class="st"><div><div class="tt">Step 5 · 复壮与菌群重建</div><div class="bd">新梢萌发、叶色转绿后，薄施 + 生根类（海藻酸/腐殖酸）根外追肥；之后施入<b>枯草芽孢杆菌 / 木霉菌等生物菌肥</b>改良土壤菌群<sup><a href="#ref">[5][12]</a></sup>——<b>生物菌剂与杀菌剂错开 7 天以上</b>，否则菌被药杀死（具体用法见下方「生物组合疗法」）。</div></div></div>
+  </div>
+
+  <div class="fig">
+  <svg viewBox="0 0 520 430" role="img" aria-label="灌根操作示意图">
+    <defs><marker id="arO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#eb6834"/></marker></defs>
+    <line x1="20" y1="180" x2="500" y2="180" stroke="#8a5a33" stroke-width="2"/>
+    <rect x="20" y="180" width="480" height="230" fill="#f3ede2"/>
+    <line x1="260" y1="70" x2="260" y2="180" stroke="#5b4632" stroke-width="9"/>
+    <ellipse cx="260" cy="52" rx="88" ry="34" fill="#3f7d4e"/>
+    <circle cx="260" cy="180" r="20" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="246" y1="166" x2="274" y2="194" stroke="#c0392b" stroke-width="2"/><line x1="274" y1="166" x2="246" y2="194" stroke="#c0392b" stroke-width="2"/>
+    <ellipse cx="260" cy="215" rx="128" ry="46" fill="none" stroke="#8a5a33" stroke-width="3" stroke-dasharray="9 6"/>
+    <ellipse cx="260" cy="215" rx="128" ry="46" fill="#eb6834" opacity="0.14"/>
+    <ellipse cx="260" cy="215" rx="128" ry="46" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-dasharray="2 6"/>
+    <g transform="translate(72,88)"><rect x="18" y="14" width="34" height="26" rx="4" fill="#3987e5"/><path d="M52,20 L86,34 L52,48 Z" fill="#3987e5"/><path d="M35,14 Q40,-8 55,4" stroke="#3987e5" stroke-width="4" fill="none"/><path d="M86,34 L110,44" stroke="#eb6834" stroke-width="2.5" marker-end="url(#arO)"/></g>
+    <g font-size="12.5" fill="#52514e">
+      <text x="290" y="60" font-weight="700" fill="#22211e">树冠</text>
+      <text x="290" y="150" font-weight="700" fill="#22211e">树干</text>
+      <text x="300" y="176" fill="#c0392b" font-weight="700">禁浇区（贴干浇灌无效且伤干）</text>
+      <text x="146" y="286" font-weight="700" fill="#b05a20">环形灌药沟 · 滴水线下</text>
+      <text x="146" y="304">挖 10–15cm 浅沟，药液分次浇入</text>
+      <text x="146" y="322">渗完再补，直至定量用完</text>
+      <text x="30" y="368">每株药液量：幼苗 0.5–1kg ｜ 幼树 5–10kg ｜ 成树 15–20kg</text>
+      <text x="30" y="392" fill="#8a5a33">7–10 天 1 次 × 2–3 次；灌后数日勿大水漫灌</text>
+    </g>
+  </svg>
+  <div class="fig"><div class="cap">图 5-2 · 灌根操作示意：药要浇在吸收根集中的滴水线环沟里，不是浇在树头。</div></div>
+  </div>
+
+  <h3>生物组合疗法：哈茨木霉 × 枯草芽孢杆菌</h3>
+  <p>治根腐不是只有化学药一条路。<b>哈茨木霉（真菌）＋枯草芽孢杆菌（细菌）</b>是目前应用最广的生防组合：一寄一抗、一慢一快，双通道压制土传病菌，还能促根养土<sup><a href="#ref">[20][21]</a></sup>。田间试验中，两菌联合施用的防病与促生效果均优于单菌<sup><a href="#ref">[22]</a></sup>。</p>
+  <div class="grid2">
+    <div class="card"><div class="h">🍄 哈茨木霉（真菌 · 持效长）</div><ul><li><b>重寄生</b>：直接缠绕、溶解病原真菌的菌丝</li><li>分泌几丁质酶等破坏病菌细胞壁——<b>对镰刀菌类真菌性根腐针对性强</b><sup><a href="#ref">[23]</a></sup></li><li>定植慢但持效久；亩用量比枯草芽孢杆菌省（约 1 斤 vs 1.5–2 斤）<sup><a href="#ref">[21]</a></sup></li></ul></div>
+    <div class="card"><div class="h">🦠 枯草芽孢杆菌（细菌 · 见效快）</div><ul><li>分泌<b>枯草菌素、抗菌蛋白、有机酸</b>，抑菌并溶菌<sup><a href="#ref">[23]</a></sup></li><li>在根际形成<b>生物膜快速占位</b>，抢走病菌生态位</li><li><b>促生</b>：解磷促氮、壮根抗逆；繁殖快，持效相对短<sup><a href="#ref">[21]</a></sup></li></ul></div>
+  </div>
+  <table>
+    <tr><th style="width:150px">场景</th><th>用法（以产品标签为准）</th></tr>
+    <tr><td><b>① 轻症治疗</b></td><td>两菌 <b>300–500 倍液灌根</b><sup><a href="#ref">[20]</a></sup>，每株药液量与化学灌根同档（幼苗 0.5–1kg / 幼树 5–10kg / 成树 15–20kg），<b>间隔 5–7 天再灌一次、连用 2 次</b>；灌后保持土壤湿润，利于活菌定植</td></tr>
+    <tr><td><b>② 化疗后接力</b></td><td>化学灌根（恶霉灵等）结束 <b>≥7 天</b>后，用本组合灌 1–2 次，重建根际有益菌群——杀菌剂不分好坏菌全杀，不接有益菌的病土很快复发（即 SOP Step 5 的展开）</td></tr>
+    <tr><td><b>③ 日常预防</b></td><td>定植前用哈茨木霉 <b>100 倍液蘸根 10–20 分钟</b>；改土时与腐熟有机肥 <b>1:50 混合沟施</b><sup><a href="#ref">[23]</a></sup>；每年 5 月雨季前与秋季各全园灌一次</td></tr>
+  </table>
+  <div class="note"><span class="h">⚙ 使用要领（活菌不是农药，用法决定成败）</span>① 与化学杀菌剂<b>错开 ≥7 天</b>——多数杀菌剂会直接杀死活菌；② 两菌之间可同桶现配现灌，也可错开 3 天交替；③ 先用少量水把菌粉化开、再兑足水量，<b>现配现用</b>，开封后尽快用完；④ 选早晨或傍晚浇施，务必浇透到根际（滴水线环沟，同图 5-2）；⑤ 土壤有有机质菌才繁殖，配合腐熟有机肥效果翻倍；⑥ 海口地温常年 20–30℃，正处两菌适宜定植温度区间<sup><a href="#ref">[23]</a></sup>。</div>
+  <div class="note red"><span class="h">⚠ 清醒看边界</span>生物组合的强项是<b>轻症治疗、预防和复壮</b>；急性重症（成片黄化萎蔫、雨季爆发期）单靠它压不住——按 SOP 先化学灌根控住，7 天后生物接力。同样别把它当「神药」无限灌，源头预防逻辑（减病源·养土·控水·护根）永远在生物菌之上。</div>
+
+  <h3>根腐病预防体系（雨季前完成）</h3>
+  <div class="grid2">
+    <div class="card"><div class="h">🕳 工程预防</div><ul><li>起垄 + 三级沟（第3章），黏重土掺砂改土</li><li>每年 <b>4 月底前</b>清淤检修全部排水沟</li><li>低洼易涝点单独开深沟或改种</li></ul></div>
+    <div class="card"><div class="h">💊 药剂预防</div><ul><li>5 月雨季来临前：<b>50% 多菌灵 500 倍</b>全园灌根一次（移栽后亦可每 30–40 天定期预防<sup><a href="#ref">[12]</a></sup>）</li><li>历史病区：恶霉灵 1000 倍重点灌</li></ul></div>
+    <div class="card"><div class="h">🌱 生物预防</div><ul><li>枯草芽孢杆菌 / 木霉菌剂 + 腐熟有机肥养土</li><li>与杀菌剂错开 ≥7 天</li></ul></div>
+    <div class="card"><div class="h">👀 巡查制度</div><ul><li>雨季<b>每周一巡</b>，台风/暴雨后 48 小时内加巡</li><li>看叶色（下部黄化）、看地（积水痕迹）、扒土抽查根颈</li><li>发现一株处理一株，登记台账</li></ul></div>
+  </div>
+
+  <h3>源头预防四步法：养土 · 护根 · 控环境</h3>
+  <p>土传病害（根腐、枯萎、猝倒、茎基腐）最难的不是治疗，而是<b>源头预防</b>——等看到死苗、黄叶、根腐再处理，往往已经晚了。病菌长期藏在<b>土壤、病残体甚至带菌肥料</b>里，遇到高温高湿、连作重茬、积水、根系受伤就爆发<sup><a href="#ref">[19]</a></sup>。记住口诀：<b>「防土传，不只靠药，重点在养土、护根、控环境。」</b></p>
+  <table>
+    <tr><th style="width:120px">步骤</th><th>具体做法（海口奇楠园对照）</th></tr>
+    <tr><td><b>① 减病源</b></td><td>前茬病株、残根、病枝叶<b>及时清出园外烧毁，严禁直接翻进土里</b>——翻埋等于给病菌留「老窝」<sup><a href="#ref">[19]</a></sup>。老苗床与旧园地补植前先做土壤消毒（生石灰翻晒/太阳能闷土/恶霉灵处理）。奇楠是多年生乔木虽不轮作，但<b>补植位＝重茬位</b>，是全园风险最高的点：病穴按 SOP Step 4 休耕消毒半年后再补。</td></tr>
+    <tr><td><b>② 养土</b></td><td>土壤不是越肥越好，<b>要让根能正常呼吸</b>：板结、透气差、盐分累积的地块根系弱、抗病力低<sup><a href="#ref">[19]</a></sup>。增施充分腐熟的有机质改善团粒结构；黏重砖红壤掺砂；长期偏施化肥的园地逐年提高有机质比例——有机肥未腐熟＝带菌＋烧根双重风险。</td></tr>
+    <tr><td><b>③ 控水</b></td><td><b>控水比补药更重要</b>：很多根腐本质是积水缺氧后诱发，<b>根系长期泡水比缺肥更危险</b><sup><a href="#ref">[19]</a></sup>。海口基地的第一预防就是排水——三级沟常备常清（第3章）、雨季周巡（第5章）、台风后 48 小时排干（第6章）。</td></tr>
+    <tr><td><b>④ 护根</b></td><td><b>提前护根，而不是发病后救根</b>。三个关键窗口<sup><a href="#ref">[19]</a></sup>：<b>定植前</b>（净土整地＋无病壮苗，验根系再下地）→ <b>缓苗期</b>（浇透定根水但禁肥、不摇动，第3章）→ <b>根系恢复期</b>（台风后/重剪后/灌根治疗后，海藻酸类生根剂＋生物菌肥帮根群重建）。日常农事不伤根：施肥离干、近蔸浅锄、雨天不进园踩踏。</td></tr>
+  </table>
+  <div class="note red"><span class="h">⚠ 误区：灌根越频繁越「安全」？</span>长期单一、高频灌杀菌剂会催生抗药性，还会杀伤土壤有益菌群<sup><a href="#ref">[19]</a></sup>。本手册全部灌根方案都是「7–10 天 × 2–3 次」的脉冲式治疗，见效即止，不是无限连灌；预防靠养土护根控环境，不靠反复灌药。注意轮换用药，治疗与生物菌剂错开 ≥7 天。</div>
+  <div class="note"><span class="h">🧮 风险快速自评（四条中两条即预警）</span>连作/重茬补植位多 ＋ 雨水多 ＋ 土壤板结 ＋ 死苗逐年增多 ＝ 土传病菌已在积累<sup><a href="#ref">[19]</a></sup>。对策是在下个雨季前完成源头处理（清残体＋改土＋病区消毒），只加药加量是压不住的。</div>
+
+  <h3>其他病害</h3>
+  <table>
+    <tr><th>病害</th><th>识别与诱因</th><th>防治</th></tr>
+    <tr><td><b>幼苗枯萎病<br>（猝倒类）</b></td><td>苗床幼苗成片枯萎死亡；老苗床、排水不良、过密易发<sup><a href="#ref">[5]</a></sup></td><td>种植前消毒苗床、合理密植；拔除病株；<b>70% 敌克松 1000–1500 倍</b>或<b>50% 多菌灵 800 倍</b>淋土 2–3 次，间隔 7–10 天<sup><a href="#ref">[5]</a></sup></td></tr>
+    <tr><td><b>炭疽病</b></td><td>叶面褐色小点→圆形/轮纹状病斑，重时落叶；阴雨潮湿、露水大时高发<sup><a href="#ref">[5]</a></sup></td><td>清病叶病枝降湿；发病初期喷 <b>80% 炭疽福美 600–700 倍</b>或<b>75% 百菌清 400–600 倍</b>，连喷 2–3 次（7–10 天间隔）<sup><a href="#ref">[5]</a></sup></td></tr>
+    <tr><td><b>白绢病</b></td><td>茎基部白色绢丝状菌丝、菜籽状菌核，苗木根颈部受害</td><td>选健康苗；清除病残体杂草；注意排水增施有机肥<sup><a href="#ref">[14]</a></sup>；栽前土壤五氯硝基苯消毒<sup><a href="#ref">[15]</a></sup></td></tr>
+    <tr><td><b>黄化</b></td><td>新叶黄、脉间黄，多缺铁/缺氮或土壤积水、板结引起</td><td>先查排水（积水性黄化常被误当缺肥越施越死）；叶面补铁+薄施氮；松土透气</td></tr>
+  </table>
+
+  <h3>主要虫害</h3>
+  <table>
+    <tr><th>虫害</th><th>为害</th><th>防治</th></tr>
+    <tr><td><b>天牛</b></td><td>幼虫从茎干、枝条或茎基蛀入咬食木质部，重则整株枯死<sup><a href="#ref">[5]</a></sup></td><td>人工捕杀卵块幼虫；发现蛀孔用注射器注入<b>80% 敌敌畏 800–1000 倍</b>后黄泥封口<sup><a href="#ref">[5]</a></sup>；灯诱成虫（7–8月成虫期）</td></tr>
+    <tr><td><b>卷叶虫</b></td><td>夏秋幼虫吐丝卷叶蛀食叶肉，重时吃光叶片<sup><a href="#ref">[5]</a></sup></td><td>及时剪除卷叶集中深埋；卷叶前/卵孵化期喷<b>25% 杀虫脒 500 倍</b>或<b>80% 敌敌畏 600–1000 倍</b>，5–7 天一次×2–3 次<sup><a href="#ref">[5]</a></sup></td></tr>
+    <tr><td><b>金龟子</b></td><td>抽梢期、花期食害嫩芽嫩梢花朵<sup><a href="#ref">[5]</a></sup></td><td>人工捕杀；喷<b>80% 敌敌畏 1000 倍</b><sup><a href="#ref">[5]</a></sup>；黑光灯/频振灯诱杀</td></tr>
+  </table>
+  <div class="note"><span class="h">⚠ 用药安全总则</span>轮换用药防抗性；<b>大面积使用前先小面积试 3–5 株</b>观察 3 天；严格按标签倍数与安全间隔期；敌敌畏等有机磷高温天慎用、采收前停用；生物制剂与化学杀菌剂错开。</div>
+</section>
+
+<!-- ============ 6 台风雨季 ============ -->
+<section id="ch6">
+  <h2><span class="no">第 6 章</span>台风与雨季管理（海口特有章）</h2>
+  <h3>台风来临前（警报发布即启动）</h3>
+  <div class="fig">
+  <svg viewBox="0 0 520 380" role="img" aria-label="台风加固三角支撑示意图">
+    <defs><marker id="arG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#52514e"/></marker></defs>
+    <line x1="20" y1="330" x2="500" y2="330" stroke="#8a5a33" stroke-width="2"/>
+    <rect x="20" y="330" width="480" height="40" fill="#f3ede2"/>
+    <line x1="260" y1="90" x2="260" y2="330" stroke="#5b4632" stroke-width="10"/>
+    <ellipse cx="260" cy="66" rx="95" ry="38" fill="#3f7d4e"/>
+    <g stroke="#6b4a2a" stroke-width="7" stroke-linecap="round">
+      <line x1="130" y1="325" x2="252" y2="160"/><line x1="390" y1="325" x2="268" y2="160"/><line x1="255" y1="352" x2="260" y2="185"/>
+    </g>
+    <circle cx="260" cy="163" r="7" fill="#c0392b"/>
+    <line x1="238" y1="330" x2="282" y2="330" stroke="#52514e" stroke-width="1.2" marker-start="url(#arG)" marker-end="url(#arG)"/>
+    <text x="260" y="322" font-size="12" fill="#52514e" text-anchor="middle">三杆三角支撑 · 迎风面为主</text>
+    <g font-size="12.5" fill="#52514e">
+      <text x="30" y="120" font-weight="700" fill="#c0392b">绑扎点（红点）：</text>
+      <text x="30" y="138">垫旧橡胶/布条防勒伤</text>
+      <text x="30" y="156">杆入土 30cm 打牢</text>
+      <text x="330" y="240" font-weight="700" fill="#22211e">台风前清单：</text>
+      <text x="330" y="260">① 加固支撑（幼树全部）</text>
+      <text x="330" y="278">② 疏剪过密枝减风阻</text>
+      <text x="330" y="296">③ 清沟预降水位</text>
+      <text x="330" y="314">④ 绑扎固定幼苗/苗床</text>
+    </g>
+  </svg>
+  <div class="cap">图 6-1 · 幼树三角支撑加固。3 年内幼树是倒伏主力，支撑保留到胸径 8cm 以上。</div>
+  </div>
+
+  <h3>台风/暴雨后 48 小时 SOP（防根腐爆发的黄金窗口）</h3>
+  <div class="sop">
+    <div class="st hot"><div><div class="tt">0–12h · 排水</div><div class="bd">所有沟渠满负荷排水，涝渍地块抽水；<b>积水每多泡一小时，根腐风险指数级上升</b>。</div></div></div>
+    <div class="st hot"><div><div class="tt">12–24h · 洗叶扶树</div><div class="bd">被泥浆糊住的叶片用清水冲洗恢复光合；歪倒幼树趁土湿软扶正培土踩实（勿拉断根系），重歪倒的适度修剪后再扶；无法扶正的截干促萌。</div></div></div>
+    <div class="st"><div><div class="tt">24–48h · 伤口处理 + 全园杀菌</div><div class="bd">锯平断枝（切口平滑不劈裂），全园喷一次保护性杀菌剂（如百菌清/多菌灵常规倍数）防真菌从伤口入侵；大切口涂愈合保护剂。扶正伤根的树按第5章 SOP 灌根一次防根腐。</div></div></div>
+    <div class="st"><div><div class="tt">48h 后 · 根外追肥 + 复查</div><div class="bd">叶面喷 0.2–0.3% 磷酸二氢钾 + 0.3% 尿素帮树体回劲；一周后复查歪倒扶正树和积水区，出现黄化萎蔫立即进入根腐急救流程。</div></div></div>
+  </div>
+  <div class="note green"><span class="h">🌧 雨季日常三条铁律</span>① 每周巡沟一次，雨后 2 小时排干积水；② 雨天不进园踩踏（踏实土壤+传播病菌）；③ 雨季施肥改薄施、远离树干，杜绝生粪。</div>
+</section>
+
+<!-- ============ 7 结香管理 ============ -->
+<section id="ch7">
+  <h2><span class="no">第 7 章</span>结香管理</h2>
+  <h3>奇楠的核心优势：早结香、快回报</h3>
+  <p>嫁接奇楠<b>种后 3–5 年，用普通电钻打孔即可结香，结香 2–3 年形成较高质量沉香</b><sup><a href="#ref">[1]</a></sup>；行业口径「3 年结香、5 年结油」<sup><a href="#ref">[2]</a></sup>，全周期约 5–6 年<sup><a href="#ref">[4]</a></sup>，而普通白木香自然结香需数十年。</p>
+  <h3>造香时机与树体准备</h3>
+  <ul>
+    <li><b>树龄/规格</b>：胸径 8cm 以上、树势健壮（约 5–6 年）；循环结香法建议 8 年以上、直径 12–15cm<sup><a href="#ref">[16]</a></sup>；</li>
+    <li><b>停肥控势</b>：造香前一年停止施肥，减缓树势促使养分转向结香（地方标准要求<sup><a href="#ref">[9]</a></sup>）；</li>
+    <li><b>病树不造香</b>：根腐病树先治好再打孔——伤口+弱树=病害加速器。</li>
+  </ul>
+  <div class="fig">
+  <svg viewBox="0 0 720 410" role="img" aria-label="打孔结香示意图">
+    <defs><marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker></defs>
+    <rect x="150" y="30" width="110" height="360" rx="14" fill="#a97b48"/>
+    <rect x="150" y="30" width="16" height="360" rx="8" fill="#8a5a33"/>
+    <rect x="244" y="30" width="16" height="360" rx="8" fill="#8a5a33"/>
+    <g fill="#3d2a18">
+      <circle cx="196" cy="80" r="8"/><circle cx="226" cy="122" r="8"/><circle cx="192" cy="168" r="8"/><circle cx="224" cy="214" r="8"/><circle cx="196" cy="260" r="8"/><circle cx="226" cy="306" r="8"/><circle cx="196" cy="352" r="8"/>
+    </g>
+    <line x1="270" y1="168" x2="270" y2="214" stroke="#52514e" stroke-width="1.2"/>
+    <g font-size="12.5" fill="#52514e">
+      <text x="286" y="186" font-weight="700" fill="#22211e">孔距 15–20cm</text>
+      <text x="286" y="204">螺旋错开布孔</text>
+      <text x="286" y="222">避开同一垂直线</text>
+    </g>
+    <g transform="translate(470,42)">
+      <circle cx="42" cy="42" r="40" fill="#d9c9a8" stroke="#8a5a33" stroke-width="3"/>
+      <circle cx="42" cy="42" r="9" fill="#3d2a18"/>
+      <path d="M42,42 L42,16" stroke="#c0392b" stroke-width="1.5" marker-end="url(#arR)"/>
+      <text x="42" y="100" font-size="12" fill="#52514e" text-anchor="middle">孔径 1–1.5cm</text>
+      <text x="42" y="118" font-size="12" fill="#52514e" text-anchor="middle">深 5–8cm · 不穿透</text>
+    </g>
+  </svg>
+  <div class="cap">图 7-1 · 打孔结香示意（主流做法）：自树干基部向上螺旋布孔，可滴注菌剂/营养液促香；结香 2–3 年后采香，树势恢复后可再打孔（往复循环结香<sup><a href="#ref">[16]</a></sup>）。造香批次挂牌记录日期，防混批。</div>
+  </div>
+  <h3>其他造香方式（了解即可）</h3>
+  <ul>
+    <li><b>传统砍伤/火烙法</b>：10 年以上或径 20cm 以上树，剥皮晒干后自树干至树高 50–60% 处火烧，6–12 个月创伤周围结香<sup><a href="#ref">[17]</a></sup>——伤树重，奇楠园一般不用；</li>
+    <li><b>菌液诱导 / 输液法</b>：孔内接入专用菌剂或输营养液强制结香，周期 3–10 年内可控<sup><a href="#ref">[18]</a></sup>；</li>
+    <li>无论哪种方式，<b>强树结好香</b>：树势管理（前 6 章）就是结香管理的一部分。</li>
+  </ul>
+</section>
+
+<!-- ============ 8 农事日历 ============ -->
+<section id="ch8">
+  <h2><span class="no">第 8 章</span>海口版农事日历（12 月）</h2>
+  <div class="cal">
+    <div class="mon"><div class="mh"><span class="m">1月</span><span class="w dry">旱</span><span class="w cool">偶寒潮</span></div><ul><li>幼苗防寒：覆盖/风障，夜间罩膜</li><li>清园：清病残枝叶烧毁</li><li>检修农具、排水设施</li><li>制定全年管理计划</li></ul><div class="risk">寒流冷风袭击幼苗死苗</div></div>
+    <div class="mon"><div class="mh"><span class="m">2月</span><span class="w dry">旱季尾</span></div><ul><li>春梢前施肥：腐熟有机肥水</li><li>育苗/嫁接准备，购苗订苗</li><li>补植缺株的挖穴改土</li></ul><div class="risk">购到带病苗（验嫁接口与根系）</div></div>
+    <div class="mon"><div class="mh"><span class="m">3月</span><span class="w rain">转湿</span></div><ul><li><b>春植黄金期开始（3–5月）</b></li><li>定植浇透定根水，连续浇水一周</li><li>新植树遮阴安排</li></ul><div class="risk">定根水不足、栽后摇苗</div></div>
+    <div class="mon"><div class="mh"><span class="m">4月</span><span class="w rain">雨季前</span></div><ul><li>完成春季定植</li><li><b>月底前清淤检修全部排水沟</b></li><li>备防台物资（支撑杆、绑带）</li></ul><div class="risk">排水沟没清就进雨季</div></div>
+    <div class="mon"><div class="mh"><span class="m">5月</span><span class="w rain">雨季始</span><span class="w wind">台风季始</span></div><ul><li><b>预防性灌根</b>：多菌灵500倍全园</li><li>幼树加固支撑</li><li>防金龟子（抽梢期）</li><li>开始每周巡园查黄化</li></ul><div class="risk">根腐病进入高发窗口</div></div>
+    <div class="mon"><div class="mh"><span class="m">6月</span><span class="w rain">雨季</span></div><ul><li>巡沟排水，雨后2h排干</li><li>伏旱前第一次松土除草</li><li>监控炭疽病、卷叶虫</li></ul><div class="risk">积水沤根；炭疽病高湿发作</div></div>
+    <div class="mon"><div class="mh"><span class="m">7月</span><span class="w rain">雨季</span><span class="w wind">台风高发</span></div><ul><li>台风前：加固、疏枝、预降水位</li><li>天牛成虫期灯诱捕杀</li><li>雨后补排涝、防根腐</li></ul><div class="risk">台风倒伏断枝</div></div>
+    <div class="mon"><div class="mh"><span class="m">8月</span><span class="w rain">台风最集中</span></div><ul><li><b>台风后48小时SOP</b>（第6章）</li><li>果实成熟（8–9月）采种即播</li><li>灾后全园杀菌一次</li></ul><div class="risk">风后涝渍→根腐爆发</div></div>
+    <div class="mon"><div class="mh"><span class="m">9月</span><span class="w rain">降雨峰值</span><span class="w wind">台风</span></div><ul><li>排涝防根腐（全年最关键月）</li><li>继续采种育苗</li><li>秋季追肥准备</li></ul><div class="risk">236mm月降雨+台风雨叠加</div></div>
+    <div class="mon"><div class="mh"><span class="m">10月</span><span class="w rain">雨季尾</span></div><ul><li>秋季追肥：营养肥每株0.2–0.3kg</li><li>排水设施复检</li><li>警惕秋台风</li></ul><div class="risk">雨季尾声松懈积水</div></div>
+    <div class="mon"><div class="mh"><span class="m">11月</span><span class="w dry">旱季始</span></div><ul><li>秋末冬初第二次松土除草</li><li>清园烧毁病残体</li><li>幼树防寒准备</li></ul><div class="risk">病残体越冬病菌</div></div>
+    <div class="mon"><div class="mh"><span class="m">12月</span><span class="w dry">旱</span></div><ul><li>年终巡查与病株台账复盘</li><li>旱季灌溉安排</li><li>工具消毒保养</li></ul><div class="risk">旱季漏灌幼树停长</div></div>
+  </div>
+</section>
+
+<!-- ============ 9 附录 ============ -->
+<section id="ch9">
+  <h2><span class="no">第 9 章</span>附录：用药速查总表与参考资料</h2>
+  <h3>用药速查总表</h3>
+  <table>
+    <tr><th>对象</th><th>药剂与倍数</th><th>用法</th><th>来源</th></tr>
+    <tr><td rowspan="3"><b>根腐病（灌根）</b></td><td>30% 恶霉灵 800–1000 倍</td><td>环形沟灌根，7–10天×2–3次；主流土传病害药剂</td><td>[12][13]</td></tr>
+    <tr><td>70% 敌克松 1000–1500 倍</td><td>淋根/淋土，兼治幼苗枯萎病</td><td>[5]</td></tr>
+    <tr><td>50% 多菌灵 WP 500–800 倍</td><td>灌根治疗 / 500倍移栽后每30–40天预防</td><td>[5][12]</td></tr>
+    <tr><td>根腐重症</td><td>6.25% 精甲·咯菌腈 1500 倍</td><td>贵重树、重症加强灌根</td><td>[12]</td></tr>
+    <tr><td>疑似疫霉类湿腐</td><td>甲霜·恶霉灵 / 精甲·嘧菌酯（按标签）</td><td>恶臭湿腐型根腐快速控制</td><td>[12]</td></tr>
+    <tr><td>病穴消毒</td><td>生石灰 0.5–1kg/穴</td><td>病死株挖除后撒施翻晒，半年后补植</td><td>[5]</td></tr>
+    <tr><td>土壤菌群重建</td><td>枯草芽孢杆菌 / 木霉菌剂</td><td>与杀菌剂错开≥7天</td><td>[5][12]</td></tr>
+    <tr><td>根腐·生物治疗/复壮</td><td>哈茨木霉＋枯草芽孢杆菌 300–500倍灌根</td><td>轻症：5–7天×2次；化疗后≥7天接力；与杀菌剂错开≥7天；现配现用、傍晚浇透</td><td>[20][21][23]</td></tr>
+    <tr><td>幼苗枯萎病</td><td>70% 敌克松 1000–1500 倍 / 50% 多菌灵 800 倍</td><td>淋土 2–3 次，间隔 7–10 天</td><td>[5]</td></tr>
+    <tr><td>炭疽病</td><td>80% 炭疽福美 600–700 倍 / 75% 百菌清 400–600 倍</td><td>发病初期喷施，连 2–3 次</td><td>[5]</td></tr>
+    <tr><td>天牛（蛀孔）</td><td>80% 敌敌畏 800–1000 倍</td><td>注孔后黄泥封口；配合人工捕杀、灯诱</td><td>[5]</td></tr>
+    <tr><td>卷叶虫</td><td>25% 杀虫脒 500 倍 / 80% 敌敌畏 600–1000 倍</td><td>卷叶前或卵孵化期，5–7天×2–3次</td><td>[5]</td></tr>
+    <tr><td>金龟子</td><td>80% 敌敌畏 1000 倍</td><td>人工捕杀+喷施，灯诱</td><td>[5]</td></tr>
+  </table>
+  <div class="note"><span class="h">⚠ 免责与安全</span>本表为公开资料汇编，倍数与用法以所购产品标签及当地植保/林业部门指导为准；有机磷类（敌敌畏等）高温时段慎用、注意人畜安全；采收前遵守安全间隔期。</div>
+
+  <h3 id="ref">参考资料</h3>
+  <ol style="font-size:13.5px">
+    <li>国家林业和草原局《聊聊奇楠沉香》 <a href="https://www.forestry.gov.cn/c/www/dzw/563217.jhtml">forestry.gov.cn</a></li>
+    <li>百度百科·沉香行业（3年结香5年结油） <a href="https://baike.baidu.com/item/沉香行业/68027430">baike.baidu.com</a></li>
+    <li>央广网：海南屯昌沉香产学研示范基地 <a href="https://www.cnr.cn/hn/qt/20230615/t20230615_526289782.shtml">cnr.cn</a></li>
+    <li>三联生活周刊·沉香产业调研 <a href="https://www.lifeweek.com.cn/h5/article/detail.do?artId=269053">lifeweek.com.cn</a></li>
+    <li>湖南省林业局《沉香树（白木香、土沉香）病虫害防治》 <a href="http://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2611835.html">lyj.hunan.gov.cn</a></li>
+    <li>海口市气候数据（维基百科·海口市 / 海口市秀英区政府 / 中国气象网） <a href="https://zh.wikipedia.org/zh-cn/海口市">zh.wikipedia.org</a> · <a href="https://xyqzf.haikou.gov.cn/hksxyqzf/gkjs/202401/bf85db2276a84c03888fa48034e74283.shtml">xyqzf.haikou.gov.cn</a></li>
+    <li>中科院地理所《海南岛》土壤分布 <a href="http://igsnrr.cas.cn/cbkx/kpyd/zgdl/cnh/202009/t20200910_5692434.html">igsnrr.cas.cn</a></li>
+    <li>爱采购寻源宝典《海南奇楠沉香种植指南》等（种植时间/密度/遮阴/台风避让） <a href="https://b2bwiki.baidu.com/article/d1hr5r1ftjstcnrvp7i0">b2bwiki.baidu.com</a></li>
+    <li>《沉香人工林培育技术规程》地方标准（基肥1–2kg/穴+250g、造香前停肥） <a href="https://dbba.sacinfo.org.cn/">dbba.sacinfo.org.cn</a></li>
+    <li>沉香结缘网《奇楠苗种植注意事项》 <a href="https://www.chen-xiang.com/zhishi/555.html">chen-xiang.com</a></li>
+    <li>促进自然结香的沉香树种植方法·专利 CN111543244A（追肥0.2–0.3kg/株） <a href="https://patents.google.com/patent/CN111543244A/zh">patents.google.com</a></li>
+    <li>根腐病综合防治（灌根方法/药剂选择，含恶霉灵、精甲·咯菌腈、灌后控水等） <a href="http://www.cetu110.com/index.php?m=content&c=index&a=show&catid=64&id=1645">cetu110.com</a> 等</li>
+    <li>恶霉灵使用方法（ChemicalBook） <a href="https://m.chemicalbook.com/NewsInfo_33277.htm">chemicalbook.com</a></li>
+    <li>湖南省林业局《如何防治结香白绢病》 <a href="http://lyj.hunan.gov.cn/tslm_71206/lykp/syjs/201512/t20151227_2601077.html">lyj.hunan.gov.cn</a></li>
+    <li>结香药材白绢病防治方法·专利 CN105230404A <a href="https://patents.google.com/patent/CN105230404A/zh">patents.google.com</a></li>
+    <li>奇楠沉香往复式循环结香方法·专利 CN115529999A <a href="https://patents.google.com/patent/CN115529999A/zh">patents.google.com</a></li>
+    <li>北京中医药大学博物馆《沉香的人工结香》 <a href="https://bowuguan.bucm.edu.cn/kpzl/zyyzs/40411.htm">bowuguan.bucm.edu.cn</a></li>
+    <li>《沉香的人工催香方法及其结香机制的研究进展》（中国野生植物资源） <a href="https://www.integrativebiology.ac.cn/zgyezwzy/CN/abstract/abstract99799.shtml">integrativebiology.ac.cn</a></li>
+    <li>小红书种植笔记《土传病害加重死苗烂根，提前做好源头预防》（2026-05，通用农作物土传病害防治经验） <a href="https://www.rednote.com/discovery/item/6a0e739c0000000038036db8">rednote.com</a></li>
+    <li>《根腐克星：枯草芽孢杆菌与哈茨木霉菌的生物急救方案》（灌根倍数与频次） <a href="https://m.baidu.com/bh/m/detail/ar_9963880800151736580">m.baidu.com</a></li>
+    <li>测土施肥网《哈茨木霉菌和枯草芽孢杆菌，哪个入地使用效果更好》（亩用量对比、繁殖与持效特性） <a href="http://www.cetu110.com/index.php?m=content&c=index&a=show&catid=64&id=1219">cetu110.com</a></li>
+    <li>两菌复配田间证据：农药新闻网《枯草芽孢杆菌+哈茨木霉菌对马铃薯疮痂病防效最优》；《北方园艺》芽孢杆菌与哈茨木霉联合施用促生试验 <a href="https://www.pesticidenews.cn/zgny/cpkj/content/e95a9228-3f00-4b6c-b138-9ee28dc1c6cf.html">pesticidenews.cn</a></li>
+    <li>哈茨木霉菌使用方法与注意事项（蘸根/沟施倍数、与杀菌剂间隔、现配现用等） <a href="https://health.baidu.com/m/detail/ar_7208213567316457763">health.baidu.com</a> · <a href="https://m.sohu.com/a/1087989755_121871518/">m.sohu.com</a></li>
+  </ol>
+  <p style="font-size:12.5px;color:var(--muted)">图片：Wikimedia Commons（CC 授权）；图解为本手册原创绘制。气候数值为多年均值约值，各统计口径 1380–1820mm 不等，以基地实测为准。</p>
+</section>
+
+</main>
+</div>
+<div id="tip"></div>
+
+<script>
+/* ---------- 侧栏高亮 ---------- */
+const links=[...document.querySelectorAll('#side a')];
+const secs=[...document.querySelectorAll('main section')];
+window.addEventListener('scroll',()=>{
+  let cur=secs[0];
+  for(const s of secs){if(s.getBoundingClientRect().top<110)cur=s}
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id));
+},{passive:true});
+
+/* ---------- 图表 tooltip ---------- */
+const tip=document.getElementById('tip');
+document.querySelectorAll('#climate [data-tip]').forEach(el=>{
+  el.addEventListener('mousemove',e=>{
+    tip.textContent=el.dataset.tip;tip.style.display='block';
+    tip.style.left=Math.min(e.clientX+14,innerWidth-120)+'px';tip.style.top=(e.clientY-34)+'px';
+  });
+  el.addEventListener('mouseleave',()=>tip.style.display='none');
+});
+
+</script>
+</body>
+</html>
