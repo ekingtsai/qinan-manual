@@ -106,19 +106,31 @@ figure.ph.missing .slot{display:flex}
   figure.ph img{display:none!important}
   a{color:inherit;text-decoration:none}
 }
+/* ---------- 移动端抽屉导航 ---------- */
+.m-only{display:none}
+#navBk{position:fixed;inset:0;background:rgba(20,20,18,.42);display:none;z-index:60}
+#navBk.show{display:block}
 @media(max-width:860px){
-  nav#side{display:none}
-  section{padding:20px 18px}
+  .m-only{display:inline-flex!important}
+  #printBtn{display:none}
+  nav#side{display:block;position:fixed;top:0;left:0;bottom:0;width:min(80vw,300px);z-index:70;background:var(--paper);border-right:1px solid var(--line);padding:18px 14px;overflow:auto;max-height:none;transform:translateX(-108%);transition:transform .25s ease}
+  nav#side.open{transform:translateX(0)}
+  nav#side a{font-size:16.5px;padding:12px 12px}
+  nav#side .grp{margin:18px 0 6px 12px}
   .topbar .sub{display:none}
+  .topbar .t{font-size:15px}
+  .btn-emg{padding:8px 12px;font-size:14px}
+  section{padding:20px 18px}
 }
 </style>
 </head>
 <body>
 
 <header class="topbar">
+  <button class="btn-plain m-only" id="menuBtn">☰ 目录</button>
   <span class="t">🌳 奇楠沉香种植手册</span><span class="sub">海口版 · 全周期管理 + 根腐病防治</span>
   <span class="sp"></span>
-  <button class="btn-plain" onclick="window.print()">🖨 打印 / 存PDF</button>
+  <button class="btn-plain" id="printBtn" onclick="window.print()">🖨 打印 / 存PDF</button>
   <a class="btn-emg" href="#sop">🔴 根腐病急救</a>
 </header>
 
@@ -743,6 +755,7 @@ figure.ph.missing .slot{display:flex}
 
 </main>
 </div>
+<div id="navBk"></div>
 <div id="tip"></div>
 
 <script>
@@ -754,6 +767,13 @@ window.addEventListener('scroll',()=>{
   for(const s of secs){if(s.getBoundingClientRect().top<110)cur=s}
   links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id));
 },{passive:true});
+
+/* ---------- 移动端目录开关 ---------- */
+const sideEl=document.getElementById('side'),navBk=document.getElementById('navBk'),menuBtn=document.getElementById('menuBtn');
+function closeNav(){sideEl.classList.remove('open');navBk.classList.remove('show')}
+menuBtn.addEventListener('click',()=>{sideEl.classList.toggle('open');navBk.classList.toggle('show')});
+navBk.addEventListener('click',closeNav);
+sideEl.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeNav));
 
 /* ---------- 图表 tooltip ---------- */
 const tip=document.getElementById('tip');
